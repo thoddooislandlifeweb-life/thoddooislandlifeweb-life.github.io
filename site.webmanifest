@@ -1,8 +1,11 @@
 {
   "name": "Thoddoo Island Life",
   "short_name": "Island Life",
-  "start_url": "index.html",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "lang": "en",
+  "description": "Locally run guesthouse on Thoddoo island, Maldives.",
   "background_color": "#f7f4ef",
   "theme_color": "#0c2a34",
   "icons": [
@@ -12,9 +15,16 @@
       "type": "image/png"
     },
     {
-      "src": "assets/logo.png",
-      "sizes": "393x393",
-      "type": "image/png"
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

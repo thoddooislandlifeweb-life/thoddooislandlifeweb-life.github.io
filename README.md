@@ -31,24 +31,52 @@ Design is in `css/style.css`; behaviour (galleries, booking form, cookie notice,
 | --- | --- | --- |
 | `WHATSAPP_NUMBER` | `js/main.js` | Digits with country code, e.g. `9607771234`. Until set, booking buttons open Booking.com. |
 | `SITE_URL` | `src/build.py` | The live address, with trailing slash. Used for SEO links and the sitemap. Rebuild after changing. |
-| `GOOGLE_SITE_VERIFICATION` | `src/build.py` | Code from Google Search Console's "HTML tag" method. Rebuild after changing. |
+| `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION`, `YANDEX_VERIFICATION` | `src/build.py` | Search engine verification codes (see the SEO section). Rebuild after changing. |
 | `GA4_ID` | `src/build.py` | Optional Google Analytics 4 ID (`G-...`). Loads only after cookie consent. Rebuild after changing. |
 | `POPUP_DELAY_MS` | `js/main.js` | How long before the "book direct" popup appears (default 6 seconds). |
 
-## Search engine setup (Google Search Console)
+## SEO: getting found on Google, Bing, Yandex, maps and AI assistants
 
-1. Publish the site (GitHub Pages: Settings → Pages → deploy from `main`, root folder), or point a domain at it.
-2. In Search Console, add the site, verify it (HTML tag above, or DNS for a domain), then submit `sitemap.xml`.
-3. Use "URL inspection" → "Request indexing" for the home page and rooms page.
+No website can be guaranteed the number one spot. What decides "guesthouse in Thoddoo" searches is mostly the map listing, reviews and links from other sites, so the steps outside the website below matter as much as the code.
 
-Already built in: unique title and description per page, canonical links, Open Graph and Twitter previews, Hotel / HotelRoom / FAQPage / BreadcrumbList structured data, an image sitemap, robots.txt, descriptive image alt text, lazy-loaded images, a preloaded hero image and a mobile-first layout.
+### Already built into the website
 
-Biggest wins outside the website:
+- A unique title (under 60 characters) and description (under 160) on every page, in English and Russian
+- Canonical links, `hreflang` English/Russian links and an image sitemap with both languages
+- Structured data: Hotel (address, phone, map, check-in times, amenities, Booking.com/Tripadvisor/Instagram/Facebook profiles), HotelRoom, WebSite (site name in results), WebPage, BreadcrumbList, FAQPage and TouristDestination (Thoddoo and its sights)
+- Open Graph and Twitter previews with image sizes, so links look right on WhatsApp, Facebook, Instagram, Telegram and X
+- Favicons in every size Google, Bing and phones ask for, and an installable web app manifest
+- `robots.txt` that welcomes search engines and AI search tools (ChatGPT, Perplexity, Claude, Gemini, Copilot)
+- `llms.txt`: a plain summary of the guesthouse (facts, rooms, getting there, contacts) that AI assistants read
+- Width and height on every photo so pages don't jump while loading (better Core Web Vitals); lazy-loaded photos and a preloaded first image
+- The 404 page works at any address
+- IndexNow: Bing and Yandex can re-read changed pages within minutes
 
-- **Google Business Profile**: create or claim the guesthouse listing and add this website as the link. This drives most "guesthouse in Thoddoo" map searches.
-- **Google Hotel Center "free booking links"**: lets the official website appear next to Booking.com in Google hotel prices.
-- Link the website from the Instagram and Facebook profiles and the Booking.com / Tripadvisor listings where allowed.
-- Ask happy guests for Google reviews.
+### Settings to fill in (`src/build.py`, then rebuild)
+
+| Setting | Where to get it |
+| --- | --- |
+| `GOOGLE_SITE_VERIFICATION` | Google Search Console → add property → "HTML tag" method → copy only the `content` value |
+| `BING_SITE_VERIFICATION` | Bing Webmaster Tools → add site → "HTML meta tag" → copy the `msvalidate.01` value (or simply import the site from Google Search Console, no code needed) |
+| `YANDEX_VERIFICATION` | Yandex Webmaster → add site → "Meta tag" → copy the `yandex-verification` value |
+
+### After publishing
+
+1. **Google Search Console**: verify, submit `sitemap.xml`, then "URL inspection" → "Request indexing" for the home, rooms and beach dinner pages (and their `/ru/` versions).
+2. **Bing Webmaster Tools**: import from Google Search Console. Bing also feeds Yahoo, DuckDuckGo, ChatGPT search and Microsoft Copilot.
+3. **Yandex Webmaster**: verify and submit `sitemap.xml`. Most Russian-speaking travellers search on Yandex.
+4. **IndexNow**: after each update goes live, run `python3 src/indexnow.py` to tell Bing, Yandex and others straight away.
+
+### Outside the website (the biggest wins)
+
+- **Google Business Profile**: claim or create the guesthouse listing, add the website, phone, WhatsApp, photos and opening hours. This drives the map results for "guesthouse Thoddoo".
+- **Google Hotel Center "free booking links"**: shows the official website next to Booking.com in Google hotel prices.
+- **Google reviews**: ask every happy guest; share the review link on WhatsApp at check-out. Reply to every review.
+- **Apple Business Connect** (Apple Maps, Siri), **Bing Places** and **Yandex Business** (Yandex Maps): the same listing, same name, address and phone everywhere.
+- **Tripadvisor and Booking.com**: add the website link where allowed and keep the photos and description current.
+- **Instagram and Facebook**: put the website link in the bio and in posts; post beach dinners, turtles and room photos regularly.
+- **Links from other sites**: ask Thoddoo travel blogs, Maldives local-island guides, transfer and dive operators you work with to link to the website.
+- **Own domain** (optional): a name such as `thoddooislandlife.com` looks more trustworthy and is easier to share. Change `SITE_URL` in `src/build.py`, rebuild, and set the domain in GitHub Pages settings.
 
 ## Booking tracking
 

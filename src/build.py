@@ -20,12 +20,22 @@ SITE_URL = "https://thoddooislandlife.github.io/"
 # ---- Google Search Console: paste the code from the "HTML tag" verification method ----
 #      (only the content="..." value), then rebuild. Leave empty if you verify by DNS.
 GOOGLE_SITE_VERIFICATION = ""
+# ---- Bing Webmaster Tools (also feeds Yahoo, DuckDuckGo, ChatGPT search, Copilot): content of the msvalidate.01 tag ----
+BING_SITE_VERIFICATION = ""
+# ---- Yandex Webmaster (Russian-speaking travellers): content of the yandex-verification tag ----
+YANDEX_VERIFICATION = ""
+# ---- IndexNow key: lets Bing, Yandex and others re-crawl pages minutes after you publish (see README) ----
+INDEXNOW_KEY = "59c3b64dc98dcb9915376fa945d67eeb"
 # ---- Google Analytics 4 measurement ID, e.g. "G-ABC123XYZ". Loads only after cookie consent. ----
 GA4_ID = ""
 
 NAME = "Thoddoo Island Life"
 BOOKING_URL = "https://www.booking.com/hotel/mv/thoddoo-island-life.html"
 TRIPADVISOR_URL = "https://www.tripadvisor.com/Hotel_Review-g6487172-d23182671-Reviews-Thoddoo_Island_Life-Thoddoo.html"
+INSTAGRAM_URL = "https://www.instagram.com/thoddooislandlife/"
+FACEBOOK_URL = "https://www.facebook.com/Experience.the.local.life/"
+PHONE = "+960 974 8788"
+MAP_URL = "https://maps.google.com/maps?q=Thoddoo%20Island%20Life%2C%20Thoddoo%2C%20Maldives"
 ADDRESS = {
     "@type": "PostalAddress",
     "streetAddress": "Sabudheleemage, Dhilbahaaru Magu",
@@ -50,7 +60,7 @@ PAGES = [
     {
         "file": "index.html",
         "title": "Thoddoo Island Life | Guesthouse on Thoddoo Island, Maldives",
-        "description": "Thoddoo Island Life is a locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, a 6-minute walk from the beach.",
+        "description": "Locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, 6 minutes from the beach.",
         "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, Alif Alif Atoll guesthouse, budget Maldives local island, Thoddoo bikini beach",
         "image": "assets/il15.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
@@ -58,7 +68,7 @@ PAGES = [
     {
         "file": "rooms.html",
         "title": "Rooms | Thoddoo Island Life Guesthouse, Maldives",
-        "description": "Three room types at Thoddoo Island Life: Deluxe Double Room with garden terrace, Double or Twin Room with Balcony, and a family room with queen and twin beds. Air conditioning, private bathroom, free Wi-Fi.",
+        "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
         "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives",
         "image": "assets/il05.jpg",
         "hero": {"slides": [('assets/il13.jpg', 'center 60%', 'Garden rooms at Thoddoo Island Life'), ('assets/il63.jpg', 'center 55%', 'Balcony room'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 6 minutes away'), ('assets/unsplash/palm-road.jpg', 'center 60%', 'Palm lanes through the farms')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
@@ -75,8 +85,8 @@ PAGES = [
     },
     {
         "file": "beach-dinner.html",
-        "title": "Romantic Beach Dinner on Thoddoo | Honeymoon, Birthday, Proposal",
-        "description": "Private candle-lit beach dinners on Thoddoo island, Maldives, styled for honeymoons, birthdays, anniversaries, proposals and family celebrations. Arranged by Thoddoo Island Life.",
+        "title": "Romantic Beach Dinner on Thoddoo | Honeymoon & Birthday",
+        "description": "Private candle-lit beach dinners on Thoddoo, Maldives, for honeymoons, birthdays, anniversaries and proposals. Styled and arranged by Thoddoo Island Life.",
         "keywords": "romantic beach dinner Thoddoo, Maldives beach dinner, honeymoon dinner Maldives, birthday beach dinner Thoddoo, proposal dinner Maldives, anniversary dinner Thoddoo",
         "image": "assets/beach-dinner/sunset-canopy.jpg",
         "hero": {"slides": [('assets/beach-dinner/sunset-canopy.jpg', 'center 62%', 'Sunset canopy dinner'), ('assets/beach-dinner/night-canopy.jpg', 'center 55%', 'Candle-lit dinner under the stars'), ('assets/il20.jpg', 'center 55%', 'Evening sky over Thoddoo')], "h1": "Beach dinner <em>under the stars</em>", "lead": "A private table on the sand for honeymoons, birthdays, anniversaries and proposals."},
@@ -86,7 +96,7 @@ PAGES = [
     {
         "file": "thoddoo.html",
         "title": "Thoddoo Island & Things to Do | Thoddoo Island Life",
-        "description": "Thoddoo, the green side of the Maldives: Vaau Magu (the Wow Road), Masjidhul Aisha, two bikini beaches, turtles on the house reef, fruit farms and sandbank trips, arranged by Thoddoo Island Life.",
+        "description": "Thoddoo, the green side of the Maldives: the Wow Road, Masjidhul Aisha, bikini beaches, turtles on the reef, fruit farms and sandbank trips from our tour desk.",
         "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, Thoddoo farms, North Ari Atoll excursions",
         "image": "assets/island/vaau-magu.jpg",
         "hero": {"slides": [('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha, Valhu Magu'), ('assets/unsplash/clear-beach.jpg', 'center 55%', 'Thoddoo bikini beach'), ('assets/il12.jpg', 'center 50%', 'The mosque dome from our rooftop'), ('assets/unsplash/farm-road-aerial.jpg', 'center 50%', 'Fruit farms in the heart of the island')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
@@ -95,7 +105,7 @@ PAGES = [
     {
         "file": "plan.html",
         "title": "Plan Your Trip: How to Get to Thoddoo | Thoddoo Island Life",
-        "description": "How to get from Malé airport to Thoddoo: the new 20-minute seaplane, daily shared speedboats or the public ferry, check-in times and answers to common questions about staying at Thoddoo Island Life.",
+        "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
         "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Thoddoo FAQ",
         "image": "assets/island/seaplane.jpg",
         "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/il47.jpg', 'center 60%', 'Arrive at Thoddoo Island Life'), ('assets/unsplash/island-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Plan <em>your trip</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
@@ -152,6 +162,45 @@ LANGS = ["en", "ru"]
 RU_DICT = json.loads((ROOT / "src" / "i18n" / "ru.json").read_text())
 RU_META = json.loads((ROOT / "src" / "i18n" / "ru-meta.json").read_text())
 MISSING = set()
+
+
+def image_size(path):
+    """(width, height) of a JPEG or PNG, read from its header; None if unknown."""
+    try:
+        data = Path(path).read_bytes()
+    except OSError:
+        return None
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(data[16:20], "big"), int.from_bytes(data[20:24], "big")
+    if data[:2] != b"\xff\xd8":
+        return None
+    i = 2
+    while i < len(data) - 9:
+        if data[i] != 0xFF:
+            i += 1
+            continue
+        marker = data[i + 1]
+        if marker in (0xC0, 0xC1, 0xC2, 0xC3, 0xC5, 0xC6, 0xC7, 0xC9, 0xCA, 0xCB, 0xCD, 0xCE, 0xCF):
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+            i += 2
+            continue
+        i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
+    return None
+
+
+def size_images(markup):
+    """Give every local <img> its real width and height so the page doesn't jump while photos load."""
+    def add(m):
+        tag = m.group(0)
+        if " width=" in tag:
+            return tag
+        src = re.search(r'src="(assets/[^"]+)"', tag)
+        size = src and image_size(ROOT / src.group(1))
+        if not size:
+            return tag
+        return tag[:4] + f' width="{size[0]}" height="{size[1]}"' + tag[4:]
+    return re.sub(r"<img\b[^>]*>", add, markup)
 
 
 def url(file, lang="en"):
@@ -237,13 +286,17 @@ def hotel_schema():
         "logo": SITE_URL + "assets/logo.png",
         "image": [SITE_URL + "assets/il15.jpg", SITE_URL + "assets/il13.jpg", SITE_URL + "assets/il05.jpg"],
         "address": ADDRESS,
+        "telephone": PHONE,
+        "hasMap": MAP_URL,
+        "containedInPlace": {"@type": "Place", "name": "Thoddoo island, Alif Alif (North Ari) Atoll, Maldives"},
+        "potentialAction": {"@type": "ReserveAction", "target": SITE_URL + "contact.html#book"},
         "checkinTime": "12:00",
         "checkoutTime": "10:30",
         "petsAllowed": False,
         "paymentAccepted": "Cash",
         "availableLanguage": "English",
         "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": a, "value": True} for a in amen],
-        "sameAs": [BOOKING_URL, TRIPADVISOR_URL],
+        "sameAs": [BOOKING_URL, TRIPADVISOR_URL, INSTAGRAM_URL, FACEBOOK_URL],
     }
 
 
@@ -263,6 +316,53 @@ def rooms_schema():
             "occupancy": {"@type": "QuantitativeValue", "maxValue": occ},
             "containedInPlace": {"@id": SITE_URL + "#hotel"},
         } for n, d, occ, img in rooms],
+    }
+
+
+def website_schema():
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": SITE_URL + "#website",
+        "url": SITE_URL,
+        "name": NAME,
+        "alternateName": ["Thoddoo Island Life Guesthouse", "Island Life Thoddoo"],
+        "inLanguage": ["en", "ru"],
+        "publisher": {"@id": SITE_URL + "#hotel"},
+    }
+
+
+def webpage_schema(page, meta, lang):
+    return {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": url(page["file"], lang) + "#webpage",
+        "url": url(page["file"], lang),
+        "name": meta["title"],
+        "description": meta["description"],
+        "inLanguage": lang,
+        "isPartOf": {"@id": SITE_URL + "#website"},
+        "about": {"@id": SITE_URL + "#hotel"},
+        "primaryImageOfPage": SITE_URL + page["image"],
+    }
+
+
+def destination_schema():
+    places = [
+        ("Vaau Magu (the Wow Road)", "Palm-lined sandy road through Thoddoo's farms."),
+        ("Masjidhul Aisha", "Mosque on Valhu Magu in the village centre."),
+        ("Thoddoo bikini beach", "Designated tourist beach, a 6-minute walk from the guesthouse."),
+        ("Thoddoo house reef", "Coral reef a few metres from the sand, with turtles."),
+        ("Thoddoo fruit farms", "Papaya, watermelon, banana and passion-fruit farms in the centre of the island."),
+    ]
+    return {
+        "@context": "https://schema.org",
+        "@type": "TouristDestination",
+        "name": "Thoddoo",
+        "description": "Farming island in Alif Alif (North Ari) Atoll, Maldives, with bikini beaches, a house reef and fruit farms.",
+        "url": url("thoddoo.html"),
+        "touristType": ["Beach lovers", "Snorkellers", "Couples", "Families", "Budget travellers"],
+        "includesAttraction": [{"@type": "TouristAttraction", "name": n, "description": d} for n, d in places],
     }
 
 
@@ -298,7 +398,11 @@ def head(page, lang="en"):
     e = html.escape
     img = SITE_URL + page["image"]
     meta = RU_META.get(page["file"], page) if lang == "ru" else page
-    verify = f'\n<meta name="google-site-verification" content="{e(GOOGLE_SITE_VERIFICATION)}">' if GOOGLE_SITE_VERIFICATION else ""
+    verify = "".join(f'\n<meta name="{n}" content="{e(v)}">' for n, v in (
+        ("google-site-verification", GOOGLE_SITE_VERIFICATION), ("msvalidate.01", BING_SITE_VERIFICATION),
+        ("yandex-verification", YANDEX_VERIFICATION)) if v)
+    isize = image_size(ROOT / page["image"])
+    img_dims = f'\n<meta property="og:image:width" content="{isize[0]}">\n<meta property="og:image:height" content="{isize[1]}">' if isize else ""
     pre = page["hero"]["slides"][0][0] if "hero" in page else ""
     preload = f'\n<link rel="preload" as="image" href="{pre}" fetchpriority="high">' if pre else ""
     if page["file"] == "index.html":
@@ -329,12 +433,17 @@ def head(page, lang="en"):
 <meta property="og:description" content="{e(meta['description'])}">
 <meta property="og:url" content="{url(page['file'], lang)}">
 <meta property="og:image" content="{img}">
+<meta property="og:image:type" content="image/jpeg">{img_dims}
 <meta property="og:image:alt" content="{NAME}, guesthouse on Thoddoo island, Maldives">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{e(meta['title'])}">
 <meta name="twitter:description" content="{e(meta['description'])}">
 <meta name="twitter:image" content="{img}">
-<link rel="icon" href="assets/logo-180.png">
+<meta name="twitter:image:alt" content="{NAME}, guesthouse on Thoddoo island, Maldives">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="{'../' if lang == 'ru' else ''}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
 <link rel="apple-touch-icon" href="assets/logo-180.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -438,8 +547,8 @@ FOOTER = f"""<footer class="footer">
       <div class="socials">
         <a class="soc soc-wa" href="#" data-wa aria-label="WhatsApp"><i class="ic ic-wa"></i></a>
         <a class="soc soc-viber" href="#" data-viber aria-label="Viber"><i class="ic ic-viber"></i></a>
-        <a class="soc soc-ig" href="#" data-ig target="_blank" rel="noopener" aria-label="Instagram"><i class="ic ic-ig"></i></a>
-        <a class="soc soc-fb" href="#" data-fb target="_blank" rel="noopener" aria-label="Facebook"><i class="ic ic-fb"></i></a>
+        <a class="soc soc-ig" href="{INSTAGRAM_URL}" data-ig target="_blank" rel="noopener" aria-label="Instagram"><i class="ic ic-ig"></i></a>
+        <a class="soc soc-fb" href="{FACEBOOK_URL}" data-fb target="_blank" rel="noopener" aria-label="Facebook"><i class="ic ic-fb"></i></a>
         <a class="soc soc-mail" href="#" data-mail aria-label="Email"><i class="ic ic-mail"></i></a>
       </div>
     </div>
@@ -505,7 +614,14 @@ def build():
             html_body = typography(html_body, lang)
             if lang == "ru":
                 label = translate(f">{label}<", lang)[1:-1]
+            meta = RU_META.get(page["file"], page) if lang == "ru" else page
             schemas = [hotel_schema()]
+            if page["file"] == "index.html":
+                schemas.append(website_schema())
+            if not page.get("noindex"):
+                schemas.append(webpage_schema(page, meta, lang))
+            if page["file"] == "thoddoo.html":
+                schemas.append(destination_schema())
             if page["file"] not in ("index.html", "404.html"):
                 schemas.append(breadcrumb_schema(page, label, lang))
             if page["file"] == "rooms.html":
@@ -513,7 +629,12 @@ def build():
             if page.get("faq_schema"):
                 schemas.append(faq_schema(translate(body, lang)))
             out = head(page, lang) + "\n".join(ld(x) for x in schemas) + "\n</head>\n<body" + (f' data-ga="{GA4_ID}"' if GA4_ID else "") + ">\n" + html_body
+            out = size_images(out)
             out = localise_paths(out, lang)
+            if page.get("noindex"):  # 404 is served at any address, so its links must be absolute
+                base = SITE_URL + ("ru/" if lang == "ru" else "")
+                out = re.sub(r'((?:href|src|poster)="|url\(\')(?![a-z]+:|#|/|\{)', lambda m: m.group(1) + base, out)
+                out = out.replace(SITE_URL + "ru/../", SITE_URL)
             dest = ROOT / page["file"] if lang == "en" else ROOT / "ru" / page["file"]
             dest.write_text(out)
         print("wrote", lang, "pages")
@@ -534,14 +655,64 @@ def build():
             sm.append(f"  <url><loc>{url(page['file'], l)}</loc>{alts}<lastmod>{today}</lastmod><priority>{pri}</priority>{img_xml}</url>")
     sm.append("</urlset>")
     (ROOT / "sitemap.xml").write_text("\n".join(sm) + "\n")
-    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    (ROOT / "robots.txt").write_text(
+        "# Every search engine and AI assistant is welcome to read this site.\n"
+        "User-agent: *\nAllow: /\n\n"
+        "# Named explicitly so AI search tools (ChatGPT, Perplexity, Claude, Gemini, Copilot) can quote us\n"
+        + "".join(f"User-agent: {b}\n" for b in ("Googlebot", "Bingbot", "YandexBot", "Applebot", "GPTBot", "OAI-SearchBot",
+                                                 "ChatGPT-User", "PerplexityBot", "ClaudeBot", "Claude-SearchBot", "Google-Extended"))
+        + f"Allow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+    (ROOT / "llms.txt").write_text(llms_txt())
+    if INDEXNOW_KEY:
+        (ROOT / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY)
     (ROOT / "site.webmanifest").write_text(json.dumps({
-        "name": NAME, "short_name": "Island Life", "start_url": "index.html", "display": "standalone",
+        "name": NAME, "short_name": "Island Life", "start_url": "./", "scope": "./", "display": "standalone",
+        "lang": "en", "description": "Locally run guesthouse on Thoddoo island, Maldives.",
         "background_color": "#f7f4ef", "theme_color": "#0c2a34",
         "icons": [{"src": "assets/logo-180.png", "sizes": "180x180", "type": "image/png"},
-                  {"src": "assets/logo.png", "sizes": "393x393", "type": "image/png"}],
+                  {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+                  {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}],
     }, indent=2) + "\n")
-    print("wrote sitemap.xml, robots.txt, site.webmanifest")
+    print("wrote sitemap.xml, robots.txt, site.webmanifest, llms.txt")
+
+
+def llms_txt():
+    """Plain-text summary for AI assistants (ChatGPT, Claude, Perplexity, Gemini). See llmstxt.org."""
+    pages = "\n".join(f"- [{p['title']}]({url(p['file'])}): {p['description']}" for p in PAGES)
+    ru = "\n".join(f"- [{RU_META[p['file']]['title']}]({url(p['file'], 'ru')})" for p in PAGES if p["file"] in RU_META)
+    return f"""# {NAME}
+
+> Small, locally run guesthouse on Thoddoo, a farming island in Alif Alif (North Ari) Atoll, Maldives. Garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up, an island tour desk and private beach dinners, a 6-minute walk from Thoddoo's bikini beach.
+
+## Key facts
+
+- Address: Sabudheleemage, Dhilbahaaru Magu, Thoddoo 09010, Alif Alif Atoll, Maldives
+- Phone, WhatsApp and Viber: {PHONE}
+- Book direct: {SITE_URL}contact.html#book (WhatsApp reply with prices)
+- Rooms: Deluxe Double Room (garden terrace, up to 2 guests); Deluxe Double or Twin Room with Balcony (up to 2); Deluxe Double or Twin Room for families (1 queen + 2 twin beds). All have air conditioning, a private bathroom, flat-screen TV, tea and coffee and free Wi-Fi.
+- Check-in 12:00 to 18:30, check-out 10:00 to 10:30. Late arrivals and early departures are arranged.
+- Getting there from Velana Airport (Malé): seaplane about 20 minutes (Thursdays and Saturdays), shared speedboat 60 to 90 minutes (daily), public ferry 4 to 5 hours (set days). The team meets guests at Thoddoo harbour.
+- Food: continental breakfast with fresh island fruit, Maldivian lunches and dinners, seafood barbecues, private beach dinners.
+- Activities: snorkelling with turtles, sandbank picnics, manta and dolphin trips, fishing, bike rides along Vaau Magu (the Wow Road), fruit-farm visits.
+- Guest rating: 9.0 "Wonderful" on Booking.com; staff rated 9.5.
+- House rules: no pets, non-smoking rooms, payment in cash at the guesthouse. Thoddoo is a local island, so no alcohol is served.
+- Languages: English website with a full Russian version.
+
+## Pages
+
+{pages}
+
+## На русском
+
+{ru}
+
+## Elsewhere
+
+- Booking.com: {BOOKING_URL}
+- Tripadvisor: {TRIPADVISOR_URL}
+- Instagram: {INSTAGRAM_URL}
+- Facebook: {FACEBOOK_URL}
+"""
 
 
 if __name__ == "__main__":
