@@ -1378,3 +1378,14 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
   .reveal.in *{animation:none!important}
   .reasons article,.teaser,.occ,.rv,.ticks.cards li,.exp,.hl,blockquote.pull{transition:none}
 }
+
+/* Welcome mosaic: frames match the 16:9 photos so the entrance photo (logo included) shows in full */
+.mosaic{height:auto;grid-template-columns:2.08fr 1fr;grid-template-rows:1fr 1fr}
+.mosaic .m1{aspect-ratio:16/9}
+.mosaic .m1 img{object-position:center!important}
+.mosaic .m2 img,.mosaic .m3 img{position:absolute;inset:0}
+@media (max-width:640px){
+  .mosaic{grid-template-columns:1fr;grid-template-rows:none}
+  .mosaic figure{aspect-ratio:16/9}
+  .mosaic .m2 img,.mosaic .m3 img{position:static}
+}
