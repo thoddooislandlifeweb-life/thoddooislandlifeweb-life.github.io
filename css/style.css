@@ -1232,59 +1232,149 @@ blockquote.pull cite::before{content:"";flex:0 0 30px;height:1px;background:var(
 .contact-list .socials,dd .socials{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;margin-top:6px}
 .contact-list .socials a.soc,dd .socials a.soc{display:grid;place-items:center;width:46px;height:46px;margin:0;padding:0}
 
-/* ===== Meet your hosts: projected quote + raised highlight cards ===== */
-.hosts .split-text{position:relative;z-index:0}
-.hosts blockquote.pull{margin:52px 0 38px;padding:50px 36px 30px;border:0;border-radius:26px;color:#fff;
-  background:radial-gradient(120% 90% at 100% 0%,rgba(227,196,143,.16),transparent 55%),linear-gradient(150deg,#106450 0%,#0b4a3b 52%,#08372c 100%);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 2px 4px rgba(8,55,44,.12),0 14px 28px -10px rgba(8,55,44,.35),0 46px 80px -34px rgba(8,55,44,.7);
-  transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
-.hosts blockquote.pull::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1.5px solid rgba(11,74,59,.28);border-radius:26px;z-index:-1;transition:inset .5s cubic-bezier(.2,.7,.2,1)}
-.hosts blockquote.pull::before{top:-28px;left:34px;width:58px;height:58px;background:linear-gradient(145deg,#ecd3a3,#c99d5c);color:#0b4a3b;font-size:3.6rem;line-height:76px;box-shadow:0 0 0 6px var(--sand-2),0 14px 26px -10px rgba(8,55,44,.55)}
-.hosts blockquote.pull p{color:#fdfaf3;font-size:clamp(1.25rem,1.9vw,1.55rem);margin-bottom:22px}
-.hosts blockquote.pull cite{color:rgba(255,255,255,.72)}
-.hosts blockquote.pull cite::before{flex-basis:36px;background:#e3c48f}
+/* =====================================================================
+   PROJECTION LAYER: one look across the site
+   Deep green cards with gold accents, raised white cards that lift on
+   hover, green icon tiles with gold line art, offset outlines on big
+   panels, and photos that sit up off the page.
+   ===================================================================== */
+body{--pbg:#fdfbf7;--pe:cubic-bezier(.2,.7,.2,1);
+  --p-gold:#e3c48f;
+  --p-tile:linear-gradient(145deg,#12614d,#0a3d31);
+  --p-green:radial-gradient(120% 90% at 100% 0%,rgba(227,196,143,.16),transparent 55%),linear-gradient(150deg,#106450 0%,#0b4a3b 52%,#08372c 100%);
+  --p-card:linear-gradient(180deg,#fff 0%,#fcfaf6 100%);
+  --p-sm:0 1px 2px rgba(12,42,52,.05),0 10px 20px -12px rgba(12,42,52,.2),0 28px 46px -32px rgba(8,55,44,.5);
+  --p-lg:0 2px 4px rgba(12,42,52,.06),0 18px 30px -14px rgba(12,42,52,.25),0 42px 60px -34px rgba(8,55,44,.6);
+  --p-xl:0 2px 4px rgba(8,55,44,.08),0 20px 40px -16px rgba(8,55,44,.3),0 60px 100px -40px rgba(8,55,44,.6);
+  --p-photo:0 2px 4px rgba(8,55,44,.08),0 16px 30px -14px rgba(8,55,44,.32),0 40px 64px -36px rgba(8,55,44,.55);
+  --p-off:16px;--p-line:rgba(11,74,59,.28)}
+.tint{--pbg:#f1f4ef}
+/* offset outline drawn behind a panel (works on panels that clip their content) */
+.travel,.book-card,.romance,.amen,.rules,.quickbook{--p-ring:var(--p-off) var(--p-off) 0 -1.5px var(--pbg),var(--p-off) var(--p-off) 0 0 var(--p-line)}
 
-.hosts .ticks.cards{gap:16px;margin-top:34px}
-.hosts .ticks.cards li{position:relative;overflow:hidden;gap:16px;padding:22px 20px 20px;border:1px solid rgba(12,42,52,.05);border-radius:20px;
-  background:linear-gradient(180deg,#fff 0%,#fcfaf6 100%);font-weight:600;font-size:.96rem;color:var(--brand);
-  box-shadow:0 1px 2px rgba(12,42,52,.05),0 10px 20px -12px rgba(12,42,52,.2),0 28px 46px -32px rgba(8,55,44,.5);
-  transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
-.hosts .ticks.cards li::after{content:"";position:absolute;left:20px;right:20px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#c99d5c,#ecd3a3);transform:scaleX(0);transform-origin:left;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.hosts .ticks.cards li::before{width:50px;height:50px;border-radius:16px;background-size:24px,auto;background-position:center;background-repeat:no-repeat;box-shadow:0 10px 18px -8px rgba(8,55,44,.55);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
-.hosts .ticks.cards li:nth-child(1)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
-.hosts .ticks.cards li:nth-child(2)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l2 3h14l2-3'/%3E%3Cpath d='M5 17v-5l7-3 7 3v5'/%3E%3Cpath d='M12 9V4'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
-.hosts .ticks.cards li:nth-child(3)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15.5 8.5l-2 5-5 2 2-5z'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
-.hosts .ticks.cards li:nth-child(4)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
+/* ---- Quotes: green projected cards ---- */
+.split-text,.room-info{position:relative;z-index:0}
+blockquote.pull{margin:52px 0 38px;padding:50px 36px 30px;border:0;border-radius:26px;color:#fff;background:var(--p-green);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 2px 4px rgba(8,55,44,.12),0 14px 28px -10px rgba(8,55,44,.35),0 46px 80px -34px rgba(8,55,44,.7);
+  transition:transform .5s var(--pe),box-shadow .5s}
+blockquote.pull::after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1.5px solid var(--p-line);border-radius:26px;z-index:-1;transition:inset .5s var(--pe)}
+blockquote.pull::before{top:-28px;left:34px;width:58px;height:58px;background:linear-gradient(145deg,#ecd3a3,#c99d5c);color:#0b4a3b;font-size:3.6rem;line-height:76px;box-shadow:0 0 0 6px var(--pbg),0 14px 26px -10px rgba(8,55,44,.55)}
+blockquote.pull p{color:#fdfaf3;font-size:clamp(1.25rem,1.9vw,1.55rem);margin-bottom:22px}
+blockquote.pull cite{color:rgba(255,255,255,.72)}
+blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
+.room-quote{position:relative;margin:0 0 26px;padding:20px 24px 18px;border:0;border-radius:18px;background:var(--p-green);color:#fdfaf3;box-shadow:var(--p-sm)}
+.room-quote span{color:rgba(255,255,255,.7)}
+
+/* ---- Raised white cards ---- */
+.reasons article,.teaser,.occ,.rv,.rv-score,.ticks.cards li,.faq details{position:relative;background:var(--p-card);border:1px solid rgba(12,42,52,.05);box-shadow:var(--p-sm);
+  transition:transform .4s var(--pe),box-shadow .4s,border-color .4s}
+.reasons article::after,.teaser::after,.occ::after,.rv::after,.ticks.cards li::after{content:"";position:absolute;left:24px;right:24px;bottom:0;height:3px;border-radius:3px 3px 0 0;background:linear-gradient(90deg,#c99d5c,#ecd3a3);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--pe);pointer-events:none}
+.ticks.cards li::after{left:20px;right:20px}
+.teaser,.occ,.rv,.ticks.cards li{overflow:hidden}
+.amen,.rules{background:var(--p-card);box-shadow:var(--p-ring),var(--p-sm)}
+.chips li{box-shadow:0 6px 12px -8px rgba(8,55,44,.35);background:var(--p-card)}
+
+/* ---- Green tiles with gold line art ---- */
+.num{width:54px;height:54px;border-radius:17px;background:var(--p-tile);color:var(--p-gold);font:500 1.2rem/1 var(--serif);box-shadow:0 12px 20px -10px rgba(8,55,44,.6);transition:transform .4s var(--pe)}
+.occ-ic{width:54px;height:54px;border-radius:17px;background:var(--p-tile);color:var(--p-gold);box-shadow:0 12px 20px -10px rgba(8,55,44,.6);transition:transform .4s var(--pe)}
+.ticks.cards li::before{width:50px;height:50px;border-radius:16px;background-size:24px,auto;background-position:center;background-repeat:no-repeat;box-shadow:0 10px 18px -8px rgba(8,55,44,.55);transition:transform .4s var(--pe)}
+.ticks.cards li:nth-child(1)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
+.ticks.cards li:nth-child(2)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 17l2 3h14l2-3'/%3E%3Cpath d='M5 17v-5l7-3 7 3v5'/%3E%3Cpath d='M12 9V4'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
+.ticks.cards li:nth-child(3)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M15.5 8.5l-2 5-5 2 2-5z'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
+.ticks.cards li:nth-child(4)::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e3c48f' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 1 1 9.5 4 6.5 6.5 0 0 0 20 14.5z'/%3E%3C/svg%3E"),linear-gradient(145deg,#12614d,#0a3d31)}
+.ticks.cards li:nth-child(n)::before{background-color:transparent}
+.perks .ic{background:var(--p-tile);border-radius:18px;box-shadow:0 12px 22px -10px rgba(8,55,44,.6);transition:transform .4s var(--pe)}
+.perks .ic::after{background:var(--p-gold)}
+.amen .ic{box-sizing:content-box;position:relative;width:20px;height:20px;padding:11px;border-radius:13px;background:var(--p-tile);-webkit-mask:none;mask:none;box-shadow:0 10px 16px -8px rgba(8,55,44,.55)}
+.amen .ic::after{content:"";position:absolute;inset:11px;background:var(--p-gold);-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.amen li{gap:14px}
+.rv figcaption b{background:var(--p-tile);color:var(--p-gold);box-shadow:0 8px 14px -8px rgba(8,55,44,.6)}
+.timeline li::before{background:#0b4a3b;border:3px solid var(--p-gold);box-shadow:0 0 0 5px var(--pbg),0 8px 14px -6px rgba(8,55,44,.55)}
+.timeline::before{background:linear-gradient(90deg,rgba(11,74,59,.35),rgba(201,157,92,.45))}
+.faq details{border-radius:18px;padding:0 24px;margin-bottom:12px;border-bottom:1px solid rgba(12,42,52,.05)}
+.faq summary::after{background:var(--p-tile);color:var(--p-gold);border:0;box-shadow:0 8px 14px -8px rgba(8,55,44,.6)}
+.faq details[open] summary::after{background:var(--p-tile)}
+.faq details[open]{box-shadow:var(--p-lg)}
+
+/* ---- Big panels: deep shadow + offset outline ---- */
+.travel{box-shadow:var(--p-ring),var(--p-xl);overflow:visible}
+.travel-head{border-radius:var(--radius) 0 0 var(--radius)}
+.travel>:last-child{border-radius:0 var(--radius) var(--radius) 0}
+.travel-head,.romance{background:var(--p-green)}
+.book-card{box-shadow:var(--p-ring),var(--p-xl)}
+.romance{box-shadow:var(--p-ring),var(--p-xl)}
+.quickbook{box-shadow:var(--p-xl)}
+.rules{border-radius:24px;padding:6px clamp(20px,3vw,34px)}
+.rules div:first-child{border-top:0}
+.rules div:last-child{border-bottom:0}
+.badge-box{background:var(--p-green);box-shadow:0 2px 4px rgba(8,55,44,.12),0 20px 36px -14px rgba(8,55,44,.6)}
+.foot-cta{box-shadow:var(--p-xl)}
+
+/* ---- Photos sit up off the page ---- */
+.exp,.hl,.mosaic figure,.room-gallery button,.masonry button,.map,.bd-video{box-shadow:var(--p-photo);transition:transform .5s var(--pe),box-shadow .5s}
+.dine-grid img,.bd-photos img,.split-media img{box-shadow:var(--p-photo)}
+.rv-track{padding:12px 2px 48px;margin:-12px 0 -36px}
+
+/* ---- Hover (mouse only) ---- */
 @media (hover:hover){
-  .hosts blockquote.pull:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 4px 8px rgba(8,55,44,.12),0 22px 40px -12px rgba(8,55,44,.4),0 60px 100px -36px rgba(8,55,44,.75)}
-  .hosts blockquote.pull:hover::after{inset:22px -22px -22px 22px}
-  .hosts .ticks.cards li:hover{transform:translateY(-8px);box-shadow:0 2px 4px rgba(12,42,52,.06),0 18px 30px -14px rgba(12,42,52,.25),0 42px 60px -34px rgba(8,55,44,.6)}
-  .hosts .ticks.cards li:hover::after{transform:scaleX(1)}
-  .hosts .ticks.cards li:hover::before{transform:translateY(-2px) rotate(-6deg)}
+  .reasons article:hover,.teaser:hover,.occ:hover,.rv:hover,.ticks.cards li:hover{transform:translateY(-8px);box-shadow:var(--p-lg);border-color:rgba(12,42,52,.05)}
+  .reasons article:hover::after,.teaser:hover::after,.occ:hover::after,.rv:hover::after,.ticks.cards li:hover::after{transform:scaleX(1)}
+  .reasons article:hover .num,.occ:hover .occ-ic,.ticks.cards li:hover::before{transform:translateY(-2px) rotate(-6deg)}
+  .perks li:hover .ic{transform:translateY(-4px)}
+  .exp:hover,.hl:hover,.mosaic figure:hover,.room-gallery button:hover,.masonry button:hover,.bd-video:hover{transform:translateY(-6px);box-shadow:0 4px 8px rgba(8,55,44,.1),0 26px 44px -18px rgba(8,55,44,.4),0 60px 90px -44px rgba(8,55,44,.6)}
+  blockquote.pull:hover{transform:translateY(-4px);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 4px 8px rgba(8,55,44,.12),0 22px 40px -12px rgba(8,55,44,.4),0 60px 100px -36px rgba(8,55,44,.75)}
+  blockquote.pull:hover::after{inset:22px -22px -22px 22px}
+  .faq details:hover{box-shadow:var(--p-lg)}
 }
-/* Desktop: quote projects out of its column toward the photo; cards rise in one after another */
+/* Touch: a gentle press instead of hover */
+@media (hover:none){
+  .reasons article:active,.teaser:active,.occ:active,.exp:active,.ticks.cards li:active{transform:scale(.985)}
+}
+
+/* ---- Cards rise in one after another ---- */
+@keyframes pRise{from{opacity:0;transform:translateY(28px)}}
+.reveal.in:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos)>*,.reveal.in .ticks.cards>li,.reveal.in .timeline>li,.amen.reveal.in li{animation:pRise .8s var(--pe) backwards}
+:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos,.ticks.cards,.timeline,.amen ul,.perks)>:nth-child(2){animation-delay:.1s!important}
+:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos,.ticks.cards,.timeline,.amen ul,.perks)>:nth-child(3){animation-delay:.2s!important}
+:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos,.ticks.cards,.timeline,.amen ul,.perks)>:nth-child(4){animation-delay:.3s!important}
+:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos,.ticks.cards,.timeline,.amen ul,.perks)>:nth-child(5){animation-delay:.4s!important}
+:is(.reasons,.teaser-grid,.exp-grid,.occasions,.hl-grid,.bd-photos,.ticks.cards,.timeline,.amen ul,.perks)>:nth-child(n+6){animation-delay:.5s!important}
+
+/* ---- Meet your hosts: desktop projection toward the photo ---- */
+.ticks.cards{gap:16px;margin-top:34px}
+.ticks.cards li{gap:16px;padding:22px 20px 20px;border-radius:20px;font-weight:600;font-size:.96rem;color:var(--brand)}
 @media (min-width:1200px){
   .hosts blockquote.pull{margin-left:-36px;padding:54px 44px 32px}
   .hosts blockquote.pull::before{left:44px}
   .hosts .ticks.cards{margin-left:-36px;gap:18px}
   .hosts .ticks.cards li{padding:24px 22px 22px}
-  .hosts .reveal .ticks.cards li{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
-  .hosts .reveal.in .ticks.cards li{opacity:1;transform:none}
-  .hosts .reveal.in .ticks.cards li:nth-child(1){transition-delay:.25s,.25s,0s}
-  .hosts .reveal.in .ticks.cards li:nth-child(2){transition-delay:.35s,.35s,0s}
-  .hosts .reveal.in .ticks.cards li:nth-child(3){transition-delay:.45s,.45s,0s}
-  .hosts .reveal.in .ticks.cards li:nth-child(4){transition-delay:.55s,.55s,0s}
-  .hosts .reveal.in .ticks.cards li:hover{transform:translateY(-8px);transition-delay:0s}
 }
+
+/* ---- Tablet ---- */
+@media (max-width:1024px){
+  .travel-head{border-radius:var(--radius) var(--radius) 0 0}
+  .travel>:last-child{border-radius:0 0 var(--radius) 0}
+}
+
+/* ---- Mobile ---- */
 @media (max-width:640px){
-  .hosts blockquote.pull{margin:48px 10px 36px 0;padding:46px 22px 24px;border-radius:22px}
-  .hosts blockquote.pull::after{inset:10px -8px -10px 10px;border-radius:22px}
-  .hosts blockquote.pull::before{left:22px;width:52px;height:52px;line-height:70px;font-size:3.3rem}
-  .hosts blockquote.pull p{font-size:1.18rem;line-height:1.55}
-  .hosts .ticks.cards{gap:12px;margin-top:28px}
-  .hosts .ticks.cards li{align-items:center;text-align:center;padding:20px 12px 18px;font-size:.88rem;gap:12px;border-radius:18px}
-  .hosts .ticks.cards li::before{width:46px;height:46px;border-radius:14px;background-size:22px,auto}
+  body{--p-off:10px}
+  blockquote.pull{margin:48px 10px 36px 0;padding:46px 22px 24px;border-radius:22px}
+  blockquote.pull::after{inset:10px -8px -10px 10px;border-radius:22px}
+  blockquote.pull::before{left:22px;width:52px;height:52px;line-height:70px;font-size:3.3rem}
+  blockquote.pull p{font-size:1.18rem;line-height:1.55}
+  .ticks.cards{gap:12px;margin-top:28px}
+  .ticks.cards li{align-items:center;text-align:center;padding:20px 12px 18px;font-size:.88rem;gap:12px;border-radius:18px}
+  .ticks.cards li::before{width:46px;height:46px;border-radius:14px;background-size:22px,auto}
+  .num,.occ-ic{width:48px;height:48px;border-radius:15px}
+  .faq details{padding:0 18px;border-radius:16px;margin-bottom:10px}
+  .rules{padding:4px 20px}
+  .travel-head{border-radius:var(--radius) var(--radius) 0 0}
+  .travel>:last-child{border-radius:0 0 var(--radius) var(--radius)}
+  .travel,.book-card,.romance,.amen,.rules{margin-right:10px}
+  .rv-track{padding:12px 2px 40px;margin:-12px 0 -28px}
 }
 @media (prefers-reduced-motion:reduce){
-  .hosts .reveal .ticks.cards li{opacity:1!important;transform:none!important;transition:none!important}
+  .reveal.in *{animation:none!important}
+  .reasons article,.teaser,.occ,.rv,.ticks.cards li,.exp,.hl,blockquote.pull{transition:none}
 }
