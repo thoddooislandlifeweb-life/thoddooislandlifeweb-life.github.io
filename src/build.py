@@ -471,7 +471,7 @@ FOOTER = f"""<footer class="footer">
     <div>
       <p class="eyebrow">Best rate guaranteed</p>
       <h3 id="popupTitle">Book direct <em>&amp; save</em></h3>
-      <p>Book with us directly on WhatsApp and get a better price than on booking websites. Same room, better rate, and we plan your transfer for free.</p>
+      <p>Book with us directly on WhatsApp and get a better price than on booking websites. Same room, better rate.</p>
       <a class="btn btn-dark" href="#" data-wa data-wa-text="Hello Thoddoo Island Life! I would like to book direct and get your best rate.">Book on WhatsApp</a>
       <button class="btn-link later">Maybe later</button>
     </div>
