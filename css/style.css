@@ -1180,13 +1180,14 @@ blockquote.pull cite::before{content:"";flex:0 0 30px;height:1px;background:var(
 .foot-bottom p{display:block;margin:0}
 .foot-bottom a{color:inherit}
 .foot-credit a{display:inline;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.foot-credit .ic{display:inline-block;width:15px;height:15px;margin:0 6px 0 4px;vertical-align:-3px}
 @media (max-width:1024px){.foot-grid{grid-template-columns:1fr 1fr;gap:36px 28px}.foot-brand{grid-column:1/-1}.foot-contact{grid-column:1/-1}}
 @media (max-width:640px){
   .foot-grid{padding:40px 0 34px;gap:32px 20px}
   .foot-col h4{margin-bottom:16px;padding-bottom:12px}
   .foot-col>a{font-size:.92rem;margin-bottom:10px}
   .foot-contact{padding-top:28px;border-top:1px solid #e0ddd5}
-  .foot-bottom{flex-direction:row;align-items:center;font-size:.8rem}
+  .foot-bottom{flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;font-size:.8rem;padding:24px 0 28px}
 }
 
 /* ===== Icons: crisp brand logos (Simple Icons, CC0) + consistent UI icons (Lucide, ISC) ===== */
