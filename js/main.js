@@ -226,14 +226,16 @@ if (rv) {
 }
 
 /* ---------- Booking forms ---------- */
-const iso = d => d.toISOString().slice(0, 10);
+// Dates as the guest's own calendar day (toISOString would shift them by the time zone)
+const iso = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const day = v => new Date(v + 'T00:00');
 $$('input[type="date"]').forEach(i => (i.min = iso(new Date())));
 $$('form').forEach(f => {
   const inp = f.elements.in, out = f.elements.out;
   if (!inp || !out) return;
   inp.addEventListener('change', () => {
     out.min = inp.value;
-    if (!out.value || out.value <= inp.value) { const d = new Date(inp.value); d.setDate(d.getDate() + 3); out.value = iso(d); }
+    if (!out.value || out.value <= inp.value) { const d = day(inp.value); d.setDate(d.getDate() + 3); out.value = iso(d); }
   });
 });
 
@@ -284,10 +286,10 @@ if (bookForm) {
       : (occ ? `I'd like to arrange a beach dinner for a ${occ.toLowerCase()}.` : "I'd like to arrange a beach dinner.");
   }
 
-  const fmt = v => v ? new Date(v).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '-';
+  const fmt = v => v ? day(v).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '-';
   bookForm.addEventListener('submit', e => {
     e.preventDefault();
-    const nights = f.in.value && f.out.value ? Math.round((new Date(f.out.value) - new Date(f.in.value)) / 864e5) : '';
+    const nights = f.in.value && f.out.value ? Math.round((day(f.out.value) - day(f.in.value)) / 864e5) : '';
     const msg = [
       'Hello Thoddoo Island Life! I would like to book direct.',
       '',

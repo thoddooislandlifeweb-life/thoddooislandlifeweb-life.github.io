@@ -555,6 +555,7 @@ FOOTER = f"""<footer class="footer">
   </div>
   <div class="container foot-bottom">
     <p>© <span id="year"></span> {NAME}. All rights reserved.</p>
+    <p class="foot-credit">Designed by <a href="mailto:rashidmohmednk@gmail.com">Vista Design</a></p>
     <a href="privacy.html">Privacy</a>
   </div>
 </footer>

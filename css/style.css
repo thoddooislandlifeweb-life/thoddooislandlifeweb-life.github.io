@@ -659,6 +659,11 @@ h3{letter-spacing:-.015em}
 .site-header.scrolled .nav-links a:hover{background:rgba(12,42,52,.07)}
 .site-header.scrolled .nav-links a.active{background:var(--green);color:#fff}
 .nav-cta{min-height:46px;padding:0 22px}
+/* Keep the desktop header on one line: Russian labels are longer, and laptops are narrow */
+html[lang=ru] .nav{gap:20px}
+html[lang=ru] .nav-links a{font-size:.84rem;padding:11px 9px}
+@media (min-width:1025px) and (max-width:1380px){.nav .brand-text{display:none}}
+@media (min-width:1025px) and (max-width:1460px){html[lang=ru] .nav .brand-text{display:none}}
 @media (max-width:1240px){
   .nav-links a{font-size:.82rem;letter-spacing:0;padding:10px 10px}
   .nav-cta{font-size:.82rem}
@@ -1174,6 +1179,7 @@ blockquote.pull cite::before{content:"";flex:0 0 30px;height:1px;background:var(
 .foot-bottom{justify-content:space-between;padding:22px 0 30px;font-size:.84rem}
 .foot-bottom p{display:block;margin:0}
 .foot-bottom a{color:inherit}
+.foot-credit a{display:inline;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:1024px){.foot-grid{grid-template-columns:1fr 1fr;gap:36px 28px}.foot-brand{grid-column:1/-1}.foot-contact{grid-column:1/-1}}
 @media (max-width:640px){
   .foot-grid{padding:40px 0 34px;gap:32px 20px}
