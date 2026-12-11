@@ -1179,7 +1179,7 @@ blockquote.pull cite::before{content:"";flex:0 0 30px;height:1px;background:var(
 .foot-bottom{justify-content:space-between;padding:22px 0 30px;font-size:.84rem}
 .foot-bottom p{display:block;margin:0}
 .foot-bottom a{color:inherit}
-.foot-credit a{display:inline;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.foot-credit a{display:inline;font-weight:600;text-decoration:none}
 .foot-credit .ic{display:inline-block;width:15px;height:15px;margin:0 6px 0 4px;vertical-align:-3px}
 @media (max-width:1024px){.foot-grid{grid-template-columns:1fr 1fr;gap:36px 28px}.foot-brand{grid-column:1/-1}.foot-contact{grid-column:1/-1}}
 @media (max-width:640px){
