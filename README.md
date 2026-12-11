@@ -30,7 +30,7 @@ Design is in `css/style.css`; behaviour (galleries, booking form, cookie notice,
 | Setting | Where | What |
 | --- | --- | --- |
 | `WHATSAPP_NUMBER` | `js/main.js` | Digits with country code, e.g. `9607771234`. Until set, booking buttons open Booking.com. |
-| `SITE_URL` | `src/build.py` | The live address, with trailing slash. Used for SEO links and the sitemap. Rebuild after changing. |
+| `SITE_URL` | `src/build.py` | The live address, with trailing slash (now `https://www.thoddooislandlife.com/`). Used for SEO links and the sitemap. Rebuild after changing. |
 | `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION`, `YANDEX_VERIFICATION` | `src/build.py` | Search engine verification codes (see the SEO section). Rebuild after changing. |
 | `GA4_ID` | `src/build.py` | Optional Google Analytics 4 ID (`G-...`). Loads only after cookie consent. Rebuild after changing. |
 | `POPUP_DELAY_MS` | `js/main.js` | How long before the "book direct" popup appears (default 6 seconds). |
