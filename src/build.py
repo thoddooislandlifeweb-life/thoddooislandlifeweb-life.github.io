@@ -406,7 +406,7 @@ def head(page, lang="en"):
     pre = page["hero"]["slides"][0][0] if "hero" in page else ""
     preload = f'\n<link rel="preload" as="image" href="{pre}" fetchpriority="high">' if pre else ""
     if page["file"] == "index.html":
-        preload = ('\n<link rel="preload" as="image" href="assets/hero-field-tall-poster.jpg" media="(max-width: 640px)" fetchpriority="high">'
+        preload = ('\n<link rel="preload" as="image" href="assets/hero-manta-tall-poster.jpg" media="(max-width: 640px)" fetchpriority="high">'
                    '\n<link rel="preload" as="image" href="assets/hero-field-wide-poster.jpg" media="(min-width: 641px)" fetchpriority="high">')
     return f"""<!DOCTYPE html>
 <html lang="{lang}">

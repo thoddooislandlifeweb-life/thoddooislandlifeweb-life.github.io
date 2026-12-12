@@ -105,15 +105,38 @@ const heroVideo = $('#heroVideo');
 if (heroVideo) {
   const pre = document.documentElement.lang === 'ru' ? '../' : '';
   const wide = window.matchMedia('(min-width: 641px)');
-  let current = '';
+  const play = v => { v.muted = true; v.play().catch(() => {}); };
+  let current = '', second = null;
   const setHero = () => {
     const kind = wide.matches ? 'wide' : 'tall';
     if (kind === current) return;
     current = kind;
-    heroVideo.poster = `${pre}assets/hero-field-${kind}-poster.jpg`;
-    heroVideo.src = `${pre}assets/hero-field-${kind}.mp4`;
-    heroVideo.muted = true;
-    heroVideo.play().catch(() => {});
+    if (second) { second.remove(); second = null; }
+    heroVideo.onended = null;
+    if (kind === 'wide') {
+      heroVideo.loop = true;
+      heroVideo.poster = `${pre}assets/hero-field-wide-poster.jpg`;
+      heroVideo.src = `${pre}assets/hero-field-wide.mp4`;
+      play(heroVideo);
+      return;
+    }
+    /* Phones: the manta clip first, then the Thoddoo aerial, then round again.
+       The aerial sits on top and fades in and out, so there is no blank frame. */
+    heroVideo.loop = false;
+    heroVideo.poster = `${pre}assets/hero-manta-tall-poster.jpg`;
+    heroVideo.src = `${pre}assets/hero-manta-tall.mp4`;
+    second = heroVideo.cloneNode(false);
+    second.removeAttribute('id');
+    second.removeAttribute('autoplay');
+    second.loop = false;
+    second.classList.add('is-hidden');
+    second.poster = `${pre}assets/hero-field-tall-poster.jpg`;
+    second.src = `${pre}assets/hero-field-tall.mp4`;
+    heroVideo.after(second);
+    const top = second;
+    heroVideo.onended = () => { top.currentTime = 0; play(top); top.classList.remove('is-hidden'); };
+    top.onended = () => { heroVideo.currentTime = 0; play(heroVideo); top.classList.add('is-hidden'); };
+    play(heroVideo);
   };
   setHero();
   wide.addEventListener ? wide.addEventListener('change', setHero) : wide.addListener(setHero);
