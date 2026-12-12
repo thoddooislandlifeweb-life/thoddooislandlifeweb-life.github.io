@@ -71,7 +71,7 @@ PAGES = [
         "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
         "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives",
         "image": "assets/il05.jpg",
-        "hero": {"slides": [('assets/il13.jpg', 'center 60%', 'Garden rooms at Thoddoo Island Life'), ('assets/il63.jpg', 'center 55%', 'Balcony room'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 6 minutes away'), ('assets/unsplash/palm-road.jpg', 'center 60%', 'Palm lanes through the farms')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
+        "hero": {"slides": [('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il05.jpg', 'center 60%', 'A bright deluxe room'), ('assets/il47.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 6 minutes away')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
         "parts": ["rooms", "house-rules", "contact-cta"],
     },
     {
@@ -99,7 +99,7 @@ PAGES = [
         "description": "Thoddoo, the green side of the Maldives: the Wow Road, Masjidhul Aisha, bikini beaches, turtles on the reef, fruit farms and sandbank trips from our tour desk.",
         "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, Thoddoo farms, North Ari Atoll excursions",
         "image": "assets/island/vaau-magu.jpg",
-        "hero": {"slides": [('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha, Valhu Magu'), ('assets/unsplash/clear-beach.jpg', 'center 55%', 'Thoddoo bikini beach'), ('assets/il12.jpg', 'center 50%', 'The mosque dome from our rooftop'), ('assets/unsplash/farm-road-aerial.jpg', 'center 50%', 'Fruit farms in the heart of the island')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
+        "hero": {"slides": [('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha, Valhu Magu'), ('assets/unsplash/clear-beach.jpg', 'center 55%', 'Thoddoo bikini beach'), ('assets/unsplash/farm-road-aerial.jpg', 'center 50%', 'Fruit farms in the heart of the island')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
         "parts": ["island-intro", "experiences", "contact-cta"],
     },
     {
@@ -141,7 +141,7 @@ EXTRA_PAGES = [
         "keywords": "Thoddoo Island Life privacy policy",
         "image": "assets/il15.jpg",
         "label": "Privacy",
-        "hero": {"slides": [('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/unsplash/palm-road.jpg', 'center 60%', 'Palm avenue')], "h1": "Privacy &amp; <em>cookies</em>", "lead": "Short and simple: what this website stores and why."},
+        "hero": {"slides": [('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road')], "h1": "Privacy &amp; <em>cookies</em>", "lead": "Short and simple: what this website stores and why."},
         "parts": ["privacy"],
     },
     {

@@ -1400,3 +1400,41 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
   .mosaic figure{aspect-ratio:16/9}
   .mosaic .m2 img,.mosaic .m3 img{position:static}
 }
+
+/* ==== Polish v2: photo occasion cards, full-frame island highlights ==== */
+/* Occasion cards: a photo on top, gold icon badge overlapping its edge */
+.occasions{gap:26px}
+.occ{padding:0;border-radius:26px;overflow:hidden}
+.occ-img{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#0a222b}
+.occ-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--pe)}
+.occ-img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(6,30,26,.35),transparent 45%)}
+.occ:hover .occ-img img{transform:scale(1.06)}
+.occ .occ-ic{position:relative;z-index:2;margin:-27px 0 14px 26px;border:3px solid #fff;font-size:1.2rem}
+.occ h3{margin:0 26px 8px;font-size:1.5rem}
+.occ p{margin:0 26px 18px;line-height:1.6}
+.occ .occ-cta{margin:0 26px 26px;font-size:.92rem}
+.occ .occ-cta::after{width:34px;height:34px;background-size:14px}
+@media (max-width:640px){
+  .occasions{grid-template-columns:1fr;gap:16px}
+  .occasions>:last-child:nth-child(odd){width:auto}
+  .occ{display:grid;grid-template-columns:38% 1fr;grid-template-rows:auto 1fr auto;border-radius:22px;min-height:150px}
+  .occ-img{grid-row:1/4;aspect-ratio:auto;height:100%}
+  .occ-img::after{background:linear-gradient(90deg,transparent 70%,rgba(255,255,255,.12))}
+  .occ .occ-ic{display:none}
+  .occ h3{grid-column:2;margin:18px 18px 4px;font-size:1.22rem}
+  .occ p{grid-column:2;margin:0 18px 10px;font-size:.86rem;line-height:1.5}
+  .occ .occ-cta{grid-column:2;margin:0 18px 16px;font-size:.85rem;gap:10px}
+  .occ .occ-cta::after{width:30px;height:30px;background-size:13px}
+}
+
+/* Island highlights: masonry, every photo shown in its full frame */
+.hl-grid{display:block;columns:3;column-gap:18px}
+.hl-grid .hl{position:relative;display:block;break-inside:avoid;margin:0 0 18px;border-radius:22px;grid-column:auto!important;grid-row:auto!important}
+.hl-grid .hl img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:initial}
+.hl figcaption{position:absolute;left:14px;bottom:14px;padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--green);font:600 .8rem/1 var(--sans);letter-spacing:.02em;box-shadow:0 8px 18px -10px rgba(8,55,44,.6)}
+.hl figcaption::before{content:"";display:inline-block;width:7px;height:7px;margin-right:8px;border-radius:50%;background:linear-gradient(145deg,#ecd3a3,#c99d5c);vertical-align:1px}
+@media (max-width:900px){.hl-grid{columns:2;column-gap:12px}.hl-grid .hl{margin-bottom:12px;border-radius:18px}}
+@media (max-width:640px){.hl figcaption{left:10px;bottom:10px;padding:7px 12px;font-size:.72rem}}
+
+/* A touch more colour: soft lagoon-to-sand wash on tinted sections */
+.tint{background:linear-gradient(180deg,#eaf4f1 0%,#f4f1ea 100%)}
