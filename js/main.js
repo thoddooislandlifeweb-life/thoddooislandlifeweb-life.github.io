@@ -201,6 +201,7 @@ const GALLERY = {
 const LABEL = RU
   ? { rooms: 'Номера', guesthouse: 'Гестхаус', food: 'Еда и ужины на пляже', island: 'Остров Тодду' }
   : { rooms: 'Rooms', guesthouse: 'Guesthouse', food: 'Food & beach dinners', island: 'Thoddoo island' };
+const GR = {"beach-dinner/night-canopy":0.818,"beach-dinner/sunset-canopy":0.75,"il01":1.778,"il02":1.778,"il03":1.778,"il04":1.778,"il05":1.778,"il06":1.778,"il07":1.778,"il08":1.778,"il09":1.778,"il10":1.778,"il13":1.905,"il17":1.333,"il19":1.333,"il20":1.333,"il21":1.333,"il22":1.333,"il23":1.333,"il24":1.333,"il29":1.333,"il30":1.33,"il31":1.336,"il33":1.333,"il35":1.333,"il36":1.333,"il38":1.333,"il39":1.333,"il43":1.333,"il45":1.333,"il46":1.333,"il48":2.112,"il49":1.242,"il50":1.501,"il51":1.333,"il52":1.333,"il53":1.333,"il54":1.333,"il56":1.333,"il57":1.333,"il58":1.333,"il59":1.333,"il60":1.778,"il61":1.778,"il62":1.736,"il63":1.778,"il64":1.333,"il66":1.333,"il68":1.778,"il70":0.819,"il71":1.333,"il72":1.778,"il73":1.333,"il75":1.333,"il76":1.778,"il77":1.778,"il78":1.778,"il79":1.778,"il80":1.778,"il84":0.75,"il85":0.75,"il86":0.75,"il87":0.75,"il88":0.75,"il89":0.75,"il90":1.333,"il91":0.562,"il92":1.778,"il93":1.389,"il94":1.778,"il95":1.778,"island/hero-sandbank":1.452,"island/seaplane":1.498,"island/th-turtle":0.876,"island/vaau-magu":1.779,"island/watermelon":1.5,"thoddoo-aerial":0.75,"thoddoo-beach-aerial":1.333,"thoddoo-boat-sunset":1.5,"thoddoo-lagoon":1.333,"thoddoo-palm-path":0.75,"thoddoo-palm-sunset":1.333,"thoddoo-sunset-beach":1.333,"unsplash/beach-aerial":1.5,"unsplash/clear-beach":1.333,"unsplash/farm-road-aerial":0.75,"unsplash/island-aerial":0.75,"unsplash/palm-road":0.75,"unsplash/speedboat-wake":1.333,"unsplash/swing-sunset":0.679};  // width / height of each gallery photo
 const masonry = $('#masonry');
 if (masonry) {
   const moreBtn = $('#moreBtn');
@@ -218,11 +219,43 @@ if (masonry) {
     list.slice(0, shown).forEach((item, i) => {
       const b = document.createElement('button');
       b.innerHTML = `<img src="${/^(island|unsplash)\//.test(item.src) ? P(item.src + '-sm') : P(item.src)}" alt="${item.cap}, Thoddoo Island Life" loading="lazy">`;
+      b.dataset.k = item.src;
       b.onclick = () => openLB(list, i);
       masonry.appendChild(b);
     });
     moreBtn.hidden = shown >= list.length;
+    justify();
+    $$('img', masonry).forEach(im => { if (!im.complete) im.addEventListener('load', justify, { once: true }); });
   };
+  /* Lay the photos out in straight rows: every photo in a row has the same height and shows in full */
+  let raf = 0;
+  function justify() {
+    cancelAnimationFrame(raf);
+    raf = requestAnimationFrame(() => {
+      const items = [...masonry.children], W = masonry.clientWidth;
+      if (!W || !items.length) return;
+      const gap = W > 640 ? 14 : 8, target = W > 900 ? 240 : W > 560 ? 190 : 130;
+      const ratio = b => { const im = b.firstElementChild; return (im && im.naturalWidth ? im.naturalWidth / im.naturalHeight : GR[b.dataset.k]) || 1.5; };
+      const place = (row, sum, last) => {
+        const inner = W - gap * (row.length - 1);
+        let h = inner / sum;
+        const fill = !last || h <= target * 1.2;
+        if (!fill) h = target;
+        let used = 0;
+        row.forEach((b, i) => {
+          const w = fill && i === row.length - 1 ? inner - used : Math.round(ratio(b) * h);
+          used += w; b.style.width = w + 'px'; b.style.height = Math.round(h) + 'px';
+        });
+      };
+      let row = [], sum = 0;
+      items.forEach(b => {
+        row.push(b); sum += ratio(b);
+        if (sum * target + gap * (row.length - 1) >= W) { place(row, sum, false); row = []; sum = 0; }
+      });
+      if (row.length) place(row, sum, true);
+    });
+  }
+  window.addEventListener('resize', justify, { passive: true });
   $$('.filters button').forEach(btn => btn.addEventListener('click', () => {
     $$('.filters button').forEach(b => b.classList.remove('on'));
     btn.classList.add('on'); filter = btn.dataset.filter; shown = 24; render();

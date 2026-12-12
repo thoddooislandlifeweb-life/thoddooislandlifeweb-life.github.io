@@ -108,7 +108,7 @@ PAGES = [
         "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
         "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Thoddoo FAQ",
         "image": "assets/island/seaplane.jpg",
-        "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/il01.jpg', 'center 60%', 'Arrive at Thoddoo Island Life'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Plan <em>your trip</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
+        "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Plan <em>your trip</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
         "parts": ["travel", "faq"],
         "faq_schema": True,
     },
