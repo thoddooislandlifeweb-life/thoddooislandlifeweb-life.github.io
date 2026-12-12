@@ -1448,3 +1448,20 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
 .masonry button{display:block;width:100%;aspect-ratio:auto;margin:0 0 14px;break-inside:avoid;flex:none}
 .masonry img{height:auto;object-fit:initial}
 @media (max-width:640px){.masonry{columns:2;column-gap:10px}.masonry button{margin-bottom:10px}}
+
+/* Reviews, computer screens only: balanced two-column block, soft contained card shadows,
+   counter on the left and arrows on the right under the cards */
+@media (min-width:1025px){
+  .rv-layout{align-items:center;grid-template-columns:minmax(320px,.78fr) 1.7fr}
+  .rv-summary h2{text-wrap:balance}
+  .rv-track{gap:20px;padding:20px 6px 44px;margin:-20px -6px -30px;scroll-padding-inline:6px}
+  .rv{flex:0 0 calc((100% - 20px)/2);min-height:344px;padding:38px 36px 28px;border-radius:26px;
+    box-shadow:0 1px 2px rgba(12,42,52,.04),0 18px 34px -22px rgba(8,55,44,.34)}
+  .rv::before{right:30px;top:16px;font-size:7rem;color:#e7efe9}
+  .rv-top{margin-bottom:24px}
+  .rv blockquote{font-size:1.02rem;line-height:1.8;margin-bottom:26px}
+  .rv figcaption{padding-top:20px}
+  .rv-nav{justify-content:flex-end;gap:12px;margin-top:10px;padding:0 2px}
+  .rv-nav #rvCount{order:-1;margin-right:auto;font-size:.86rem;letter-spacing:.06em}
+  .rv-nav button{width:44px;height:44px}
+}
