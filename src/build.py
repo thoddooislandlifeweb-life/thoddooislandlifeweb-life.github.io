@@ -89,7 +89,7 @@ PAGES = [
         "description": "Private candle-lit beach dinners on Thoddoo, Maldives, for honeymoons, birthdays, anniversaries and proposals. Styled and arranged by Thoddoo Island Life.",
         "keywords": "romantic beach dinner Thoddoo, Maldives beach dinner, honeymoon dinner Maldives, birthday beach dinner Thoddoo, proposal dinner Maldives, anniversary dinner Thoddoo",
         "image": "assets/beach-dinner/sunset-canopy.jpg",
-        "hero": {"slides": [('assets/il29.jpg', 'center 50%', 'Sunset canopy dinner'), ('assets/il30.jpg', 'center 55%', 'Candle-lit dinner under the stars'), ('assets/il20.jpg', 'center 55%', 'Evening sky over Thoddoo')], "h1": "Beach dinner <em>under the stars</em>", "lead": "A private table on the sand for honeymoons, birthdays, anniversaries and proposals."},
+        "hero": {"slides": [('assets/beach-dinner/canopy-sea.jpg', 'center 52%', 'Private canopy dinner by the sea'), ('assets/beach-dinner/heart-aerial.jpg', 'center 46%', 'A heart of lights around your table, seen from above')], "h1": "Beach dinner <em>under the stars</em>", "lead": "A private table on the sand for honeymoons, birthdays, anniversaries and proposals."},
         "parts": ["beach-dinner", "contact-cta"],
         "faq_schema": True,
     },
