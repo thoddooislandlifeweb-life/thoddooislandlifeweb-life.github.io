@@ -1521,3 +1521,19 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
 
 /* Activity cards on the Thoddoo page: wider frames so the landscape photos are shown almost whole */
 @media (min-width:641px){.exp-grid.exp-wide .exp{aspect-ratio:4/3}}
+
+/* ==== Beach dinner hero: two portrait photos shown whole ==== */
+.ph-frame:has(.ph-slide[style*="canopy-sea"]){background:radial-gradient(120% 90% at 50% 0%,#1d4a5c 0%,#0b2530 55%,#06161d 100%)}
+@media (min-width:768px){
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]){height:auto}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"])::before{content:"";position:absolute;inset:-40px;background:url('../assets/beach-dinner/canopy-sea.jpg') center/cover;filter:blur(38px) saturate(1.2) brightness(.55);z-index:0}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"])::after{display:none}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]) .ph-slides{position:relative;inset:auto;display:flex;align-items:center;justify-content:center;gap:clamp(18px,2.4vw,34px);padding:clamp(30px,4vw,48px) 0 clamp(44px,5vw,62px);z-index:1}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]) .ph-slide{position:relative;inset:auto;width:min(38%,360px);height:auto;aspect-ratio:3/4;opacity:1!important;transform:none!important;background-size:cover;background-position:center!important;border:6px solid rgba(255,255,255,.92);border-radius:22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.08)}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]) .ph-slide:first-child{transform:rotate(-2deg)!important}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]) .ph-slide:last-child{transform:rotate(2deg) translateY(14px)!important}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]) .ph-dots{display:none}
+}
+@media (max-width:767px){
+  .ph-frame:has(.ph-slide[style*="canopy-sea"]){height:auto;aspect-ratio:4/5}
+}
