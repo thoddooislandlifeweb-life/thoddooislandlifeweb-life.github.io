@@ -1537,3 +1537,8 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
 @media (max-width:767px){
   .ph-frame:has(.ph-slide[style*="canopy-sea"]){height:auto;aspect-ratio:4/5}
 }
+
+/* Beach dinner hero: a crystal-clear Maldivian lagoon behind the two framed photos */
+@media (min-width:768px){
+  .ph-frame:has(.ph-slide[style*="canopy-sea"])::before{inset:0;filter:none;background:linear-gradient(180deg,rgba(4,38,54,.08),rgba(4,38,54,.34)),url('../assets/beach-dinner/maldives-water.jpg') center 60%/cover}
+}
