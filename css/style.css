@@ -1438,3 +1438,13 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
 
 /* A touch more colour: soft lagoon-to-sand wash on tinted sections */
 .tint{background:linear-gradient(180deg,#eaf4f1 0%,#f4f1ea 100%)}
+
+/* ==== Polish v3: frames that show more of each photo ==== */
+/* Experience cards: square on desktop, 5:4 on phones, so portrait and landscape photos both sit well */
+.exp{aspect-ratio:1/1}
+@media (max-width:640px){.exp{aspect-ratio:5/4}}
+/* Gallery page: true masonry, every photo in its full frame */
+.masonry{display:block;columns:4 220px;column-gap:14px}
+.masonry button{display:block;width:100%;aspect-ratio:auto;margin:0 0 14px;break-inside:avoid;flex:none}
+.masonry img{height:auto;object-fit:initial}
+@media (max-width:640px){.masonry{columns:2;column-gap:10px}.masonry button{margin-bottom:10px}}
