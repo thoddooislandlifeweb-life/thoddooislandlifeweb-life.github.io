@@ -60,7 +60,7 @@ PAGES = [
     {
         "file": "index.html",
         "title": "Thoddoo Island Life | Guesthouse on Thoddoo Island, Maldives",
-        "description": "Locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, 6 minutes from the beach.",
+        "description": "Locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, 15 minutes from the beach.",
         "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, Alif Alif Atoll guesthouse, budget Maldives local island, Thoddoo bikini beach",
         "image": "assets/il15.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
@@ -71,7 +71,7 @@ PAGES = [
         "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
         "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives",
         "image": "assets/il05.jpg",
-        "hero": {"slides": [('assets/il13.jpg', 'center 60%', 'Garden rooms at Thoddoo Island Life'), ('assets/il63.jpg', 'center 55%', 'Balcony room'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 6 minutes away'), ('assets/unsplash/palm-road.jpg', 'center 60%', 'Palm lanes through the farms')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
+        "hero": {"slides": [('assets/il13.jpg', 'center 60%', 'Garden rooms at Thoddoo Island Life'), ('assets/il63.jpg', 'center 55%', 'Balcony room'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 15 minutes away'), ('assets/unsplash/palm-road.jpg', 'center 60%', 'Palm lanes through the farms')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
         "parts": ["rooms", "house-rules", "contact-cta"],
     },
     {
@@ -127,7 +127,7 @@ PAGES = [
         "description": "Contact Thoddoo Island Life on WhatsApp to check availability and book direct. Address: Sabudheleemage, Dhilbahaaru Magu, Thoddoo 09010, Maldives.",
         "keywords": "book Thoddoo guesthouse, Thoddoo Island Life contact, Thoddoo Island Life WhatsApp, Thoddoo Island Life address",
         "image": "assets/il15.jpg",
-        "hero": {"slides": [('assets/il15.jpg', '62% 50%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 6 minutes' walk")], "h1": "Contact &amp; <em>book direct</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
+        "hero": {"slides": [('assets/il15.jpg', '62% 50%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Contact &amp; <em>book direct</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
         "parts": ["about"],
     },
 ]
@@ -281,7 +281,7 @@ def hotel_schema():
         "@type": "Hotel",
         "@id": SITE_URL + "#hotel",
         "name": NAME,
-        "description": "Locally run guesthouse on Thoddoo island, Alif Alif Atoll, Maldives, a 6-minute walk from Thoddoo Beach.",
+        "description": "Locally run guesthouse on Thoddoo island, Alif Alif Atoll, Maldives, a 15-minute walk from Thoddoo Beach.",
         "url": SITE_URL,
         "logo": SITE_URL + "assets/logo.png",
         "image": [SITE_URL + "assets/il15.jpg", SITE_URL + "assets/il13.jpg", SITE_URL + "assets/il05.jpg"],
@@ -351,7 +351,7 @@ def destination_schema():
     places = [
         ("Vaau Magu (the Wow Road)", "Palm-lined sandy road through Thoddoo's farms."),
         ("Masjidhul Aisha", "Mosque on Valhu Magu in the village centre."),
-        ("Thoddoo bikini beach", "Designated tourist beach, a 6-minute walk from the guesthouse."),
+        ("Thoddoo bikini beach", "Designated tourist beach, a 15-minute walk from the guesthouse."),
         ("Thoddoo house reef", "Coral reef a few metres from the sand, with turtles."),
         ("Thoddoo fruit farms", "Papaya, watermelon, banana and passion-fruit farms in the centre of the island."),
     ]
@@ -530,7 +530,7 @@ FOOTER = f"""<footer class="footer">
   <div class="container foot-grid">
     <div class="foot-brand">
       <a class="brand light" href="index.html"><img class="brand-mark" src="assets/logo-180.png" alt="" width="64" height="64"><span class="brand-text"><b>Thoddoo <i>Island Life</i></b><small>Maldives</small></span></a>
-      <p>A small, locally run guesthouse on the garden island of Thoddoo. Six minutes from the bikini beach.</p>
+      <p>A small, locally run guesthouse on the garden island of Thoddoo. Fifteen minutes from the bikini beach.</p>
       <div class="foot-rating"><span class="score-badge">9.0</span><span><strong>Wonderful</strong><small>Booking.com guest rating</small></span></div>
     </div>
     <nav class="foot-col" aria-label="Stay">
@@ -683,7 +683,7 @@ def llms_txt():
     ru = "\n".join(f"- [{RU_META[p['file']]['title']}]({url(p['file'], 'ru')})" for p in PAGES if p["file"] in RU_META)
     return f"""# {NAME}
 
-> Small, locally run guesthouse on Thoddoo, a farming island in Alif Alif (North Ari) Atoll, Maldives. Garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up, an island tour desk and private beach dinners, a 6-minute walk from Thoddoo's bikini beach.
+> Small, locally run guesthouse on Thoddoo, a farming island in Alif Alif (North Ari) Atoll, Maldives. Garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up, an island tour desk and private beach dinners, a 15-minute walk from Thoddoo's bikini beach.
 
 ## Key facts
 
