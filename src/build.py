@@ -636,6 +636,9 @@ def build():
                 base = SITE_URL + ("ru/" if lang == "ru" else "")
                 out = re.sub(r'((?:href|src|poster)="|url\(\')(?![a-z]+:|#|/|\{)', lambda m: m.group(1) + base, out)
                 out = out.replace(SITE_URL + "ru/../", SITE_URL)
+            # Link home pages by their main address ("./", "ru/") rather than "index.html",
+            # so Google only ever sees the canonical URL.
+            out = re.sub(r'href="([^"]*?)index\.html(#[^"]*)?"', lambda m: f'href="{m.group(1) or "./"}{m.group(2) or ""}"', out)
             dest = ROOT / page["file"] if lang == "en" else ROOT / "ru" / page["file"]
             dest.write_text(out)
         print("wrote", lang, "pages")
