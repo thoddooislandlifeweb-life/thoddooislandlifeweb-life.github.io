@@ -61,7 +61,7 @@ PAGES = [
         "file": "index.html",
         "title": "Thoddoo Island Life | Boutique Guesthouse on Thoddoo, Maldives",
         "description": "Boutique garden guesthouse on Thoddoo, Maldives. Rated 9.0 on Booking.com and 4.9 on Google: garden and balcony rooms, island breakfasts, harbour pick-up, near the bikini beach.",
-        "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, Alif Alif Atoll guesthouse, budget Maldives local island, Thoddoo bikini beach",
+        "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, boutique guesthouse Maldives, local island Maldives, Maldives on a budget, affordable Maldives holiday 2027, Maldives guesthouse near bikini beach, Thoddoo bikini beach, Alif Alif Atoll guesthouse, North Ari Atoll, Maldives honeymoon budget, Maldives family holiday, book direct Maldives",
         "image": "assets/new/frontage.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
     },
@@ -69,7 +69,7 @@ PAGES = [
         "file": "rooms.html",
         "title": "Rooms | Thoddoo Island Life Guesthouse, Maldives",
         "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
-        "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives",
+        "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives, air-conditioned room Maldives local island, cheap hotel rooms Maldives, Thoddoo accommodation",
         "image": "assets/il05.jpg",
         "hero": {"slides": [('assets/il77.jpg', 'center 60%', 'A welcome on your bed'), ('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il01.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 15 minutes away')], "h1": "Your room <em>in the garden</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
         "parts": ["rooms", "house-rules", "contact-cta"],
@@ -78,7 +78,7 @@ PAGES = [
         "file": "dining.html",
         "title": "Dining & Beach Dinners | Thoddoo Island Life, Maldives",
         "description": "Breakfast with fresh island fruit, home-style Maldivian lunches, seafood barbecues and candle-lit dinners on the beach at Thoddoo Island Life guesthouse.",
-        "keywords": "Thoddoo restaurant, breakfast Thoddoo, romantic beach dinner Maldives, seafood barbecue Thoddoo, Maldivian food Thoddoo",
+        "keywords": "Thoddoo restaurant, breakfast Thoddoo, Maldivian food Thoddoo, seafood barbecue Thoddoo, romantic beach dinner Maldives, where to eat Thoddoo, halal food Maldives local island",
         "image": "assets/il75.jpg",
         "hero": {"slides": [('assets/il24.jpg', 'center 50%', 'Grilled reef fish from our kitchen'), ('assets/il25.jpg', 'center 45%', 'Dinner with friends at the guesthouse'), ('assets/il38.jpg', 'center 55%', 'Sunset on Thoddoo beach'), ('assets/il19.jpg', 'center 55%', 'Sunset on the west coast')], "h1": "Island <em>flavours</em>", "lead": "Fresh fruit from Thoddoo's farms, reef fish from the morning catch, and dinner on the sand."},
         "parts": ["dining", "contact-cta"],
@@ -87,7 +87,7 @@ PAGES = [
         "file": "beach-dinner.html",
         "title": "Romantic Beach Dinner on Thoddoo | Honeymoon & Birthday",
         "description": "Private candle-lit beach dinners on Thoddoo, Maldives, for honeymoons, birthdays, anniversaries and proposals. Styled and arranged by Thoddoo Island Life.",
-        "keywords": "romantic beach dinner Thoddoo, Maldives beach dinner, honeymoon dinner Maldives, birthday beach dinner Thoddoo, proposal dinner Maldives, anniversary dinner Thoddoo",
+        "keywords": "romantic beach dinner Thoddoo, Maldives beach dinner, honeymoon dinner Maldives, birthday beach dinner Thoddoo, proposal dinner Maldives, anniversary dinner Thoddoo, candle-lit dinner on the beach Maldives, Maldives honeymoon ideas",
         "image": "assets/beach-dinner/sunset-canopy.jpg",
         "hero": {"slides": [('assets/beach-dinner/canopy-sea.jpg', 'center 52%', 'Private canopy dinner by the sea'), ('assets/beach-dinner/heart-aerial.jpg', 'center 46%', 'A heart of lights around your table, seen from above')], "h1": "Beach dinner <em>under the stars</em>", "lead": "A private table on the sand for honeymoons, birthdays, anniversaries and proposals."},
         "parts": ["beach-dinner", "contact-cta"],
@@ -97,7 +97,7 @@ PAGES = [
         "file": "thoddoo.html",
         "title": "Thoddoo Island & Things to Do | Thoddoo Island Life",
         "description": "Thoddoo, the green side of the Maldives: the Wow Road, Masjidhul Aisha, bikini beaches, turtles on the reef, fruit farms and sandbank trips from our tour desk.",
-        "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, Thoddoo farms, North Ari Atoll excursions",
+        "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, manta snorkelling Maldives, Thoddoo farms, watermelon island Maldives, North Ari Atoll excursions, best local island Maldives",
         "image": "assets/island/vaau-magu.jpg",
         "hero": {"slides": [('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha, Valhu Magu'), ('assets/unsplash/clear-beach.jpg', 'center 55%', 'Thoddoo bikini beach'), ('assets/thoddoo-lagoon.jpg', 'center 50%', 'The lagoon and reef around Thoddoo')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
         "parts": ["island-intro", "experiences", "contact-cta"],
@@ -106,7 +106,7 @@ PAGES = [
         "file": "plan.html",
         "title": "Plan Your Trip: How to Get to Thoddoo | Thoddoo Island Life",
         "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
-        "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Thoddoo FAQ",
+        "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Velana airport to Thoddoo, Thoddoo FAQ, Maldives local island rules, Maldives travel tips 2027",
         "image": "assets/island/seaplane.jpg",
         "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Your way <em>to Thoddoo</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
         "parts": ["travel", "faq"],
@@ -116,7 +116,7 @@ PAGES = [
         "file": "gallery.html",
         "title": "Photo Gallery | Thoddoo Island Life Guesthouse, Maldives",
         "description": "Photos of Thoddoo Island Life: rooms, garden, food, beach dinners and the beaches, reefs and farms of Thoddoo island.",
-        "keywords": "Thoddoo Island Life photos, Thoddoo guesthouse pictures, Thoddoo beach photos",
+        "keywords": "Thoddoo Island Life photos, Thoddoo guesthouse pictures, Thoddoo beach photos, Thoddoo rooms photos, Maldives guesthouse photos",
         "image": "assets/il13.jpg",
         "hero": {"slides": [('assets/il96.jpg', '70% 40%', 'Our guesthouse, garden and balconies'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/il38.jpg', 'center 55%', 'Sunset on Thoddoo beach')], "h1": "Life <em>on the island</em>", "lead": "Rooms, garden, food and island, as our guests see them."},
         "parts": ["gallery"],
@@ -125,7 +125,7 @@ PAGES = [
         "file": "contact.html",
         "title": "Contact & Book Direct | Thoddoo Island Life, Maldives",
         "description": "Contact Thoddoo Island Life on WhatsApp to check availability and book direct. Address: Sabudheleemage, Dhilbahaaru Magu, Thoddoo 09010, Maldives.",
-        "keywords": "book Thoddoo guesthouse, Thoddoo Island Life contact, Thoddoo Island Life WhatsApp, Thoddoo Island Life address",
+        "keywords": "book Thoddoo guesthouse, Thoddoo Island Life contact, Thoddoo Island Life WhatsApp, Thoddoo Island Life address, book direct Maldives guesthouse, best price Thoddoo",
         "image": "assets/new/entrance.jpg",
         "hero": {"slides": [('assets/new/entrance.jpg', '50% 35%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Book direct, <em>save more</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
         "parts": ["about"],
@@ -409,9 +409,9 @@ def head(page, lang="en"):
     pre = page["hero"]["slides"][0][0] if "hero" in page else ""
     preload = f'\n<link rel="preload" as="image" href="{pre}" fetchpriority="high">' if pre else ""
     if page["file"] == "index.html":
-        preload = ('\n<link rel="preload" as="image" href="assets/new/entrance-tall.jpg" '
-                   'imagesrcset="assets/new/entrance-tall-sm.jpg 700w, assets/new/entrance-tall.jpg 1200w" '
-                   'imagesizes="(max-width:980px) 92vw, 560px" fetchpriority="high">')
+        preload = ('\n<link rel="preload" as="image" href="assets/new/frontage.jpg" '
+                   'imagesrcset="assets/new/frontage-sm.jpg 900w, assets/new/frontage.jpg 1680w" '
+                   'imagesizes="(max-width:980px) 100vw, 54vw" fetchpriority="high">')
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>

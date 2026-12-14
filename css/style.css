@@ -2059,3 +2059,146 @@ blockquote.pull cite{font:500 .64rem/1 var(--sans)!important;letter-spacing:.24e
 .ph-dots button{box-shadow:0 0 6px rgba(0,0,0,.35)}
 @media (min-width:981px){.lx-hero .ph-bar{bottom:72px!important;right:28px!important}}
 .cookies,.popup-card{border-radius:var(--lx-r)!important}.cookies h4,.popup-card h3{font-family:var(--serif)!important}
+
+/* ===== WhatsApp buttons in WhatsApp green ===== */
+a.btn[data-wa],.btn.btn-outline[data-wa],.btn.btn-ghost[data-wa],.btn.btn-dark[data-wa]{background:#25d366!important;border-color:#25d366!important;color:#fff!important}
+a.btn[data-wa]:hover{background:#1ebe5b!important;border-color:#1ebe5b!important;color:#fff!important}
+.wa-float{background:#25d366!important}
+.mobile-bar .mb-wa{background:#25d366!important}
+
+/* ===== Mobile perfection ===== */
+@media (max-width:640px){
+  .container{width:min(100% - 40px,1240px)!important}
+  .btn{min-height:50px!important;padding:0 20px!important;font:500 .8rem/1 var(--sans)!important;letter-spacing:.1em!important}
+  /* hero */
+  .lx-hero .hero-head{padding:32px 20px 8px!important}
+  .lx-hero h1{font-size:2.65rem!important;line-height:1.02!important;margin-bottom:16px!important}
+  .lx-hero .hero-lead{font-size:1.02rem!important;line-height:1.6!important;margin-bottom:22px!important;max-width:none}
+  .lx-hero .ph2-proof,.ph2-proof{display:grid!important;grid-template-columns:1fr 1fr;gap:0!important;margin:0 0 24px!important;border-top:1px solid var(--lx-line);border-bottom:1px solid var(--lx-line)}
+  .ph2-proof li{padding:14px 0!important;gap:10px!important}
+  .ph2-proof li+li{border-left:1px solid var(--lx-line)!important;padding-left:16px!important}
+  .ph2-proof b{font-size:1.7rem!important}
+  .ph2-proof li span{font-size:.6rem!important;letter-spacing:.16em!important;border-left:0!important;padding-left:0!important}
+  .ph2-proof li span small{font-size:.75rem!important}
+  .lx-hero .hero2-cta{display:grid!important;grid-template-columns:1fr 1fr;gap:10px}
+  .lx-hero .hero2-cta .btn{flex:none!important;width:100%}
+  .lx-hero .hero2-cta .btn .ic-arrow{display:none}
+  /* booking form */
+  .lx-hero .quickbook{width:auto!important;margin:24px 20px 0!important;display:grid!important;grid-template-columns:1fr 1fr!important;padding:0!important;box-shadow:none!important}
+  .lx-hero .quickbook .qb-date{padding:16px 16px!important;border-right:1px solid var(--lx-line)!important;border-bottom:1px solid var(--lx-line)!important}
+  .lx-hero .quickbook .qb-date+.qb-date{border-right:0!important}
+  .lx-hero .quickbook .qb-date .ic{display:none!important}
+  .quickbook b{font-size:1.12rem!important}
+  .lx-hero .quickbook .qb-guests{grid-column:1/-1;padding:14px 16px!important;border:0!important;border-bottom:1px solid var(--lx-line)!important;border-radius:0!important}
+  .lx-hero .quickbook .qb-guests>.ic{display:none!important}
+  .qb-steps{display:grid!important;grid-template-columns:1fr 1fr;gap:12px!important;width:100%}
+  .stepper{display:flex!important;flex-direction:column;align-items:flex-start!important;gap:8px!important}
+  .stepper span{margin:0!important}
+  .stepper>button,.stepper>input{display:inline-block}
+  .stepper{flex-direction:row!important;flex-wrap:wrap;align-items:center!important}
+  .stepper span{flex:1 0 100%}
+  .quickbook .stepper button{width:34px!important;height:34px!important}
+  .lx-hero .quickbook .qb-btn{grid-column:1/-1;margin:0!important;border-radius:0 0 var(--lx-r) var(--lx-r)!important;min-height:54px!important;width:100%}
+  /* perks */
+  .perks{padding:36px 20px 0!important;row-gap:24px!important}
+  .perks li{padding:0 10px!important;font-size:1.05rem!important}
+  /* headings & text */
+  h2{font-size:2.2rem!important}
+  .section{padding:64px 0!important}
+  .lead-serif{font-size:1.5rem!important}
+  .center .sub,.sub{font-size:.98rem!important}
+  /* mobile bar */
+  .mobile-bar{padding:8px 10px calc(8px + env(safe-area-inset-bottom))!important;gap:8px!important;background:rgba(248,245,239,.96)!important;backdrop-filter:blur(10px);box-shadow:0 -1px 0 var(--lx-line)!important}
+  .mobile-bar a{border-radius:var(--lx-r)!important;min-height:48px;font:500 .95rem/1 var(--sans)!important;letter-spacing:.02em!important}
+  .mobile-bar .mb-book{background:var(--lx-green)!important}
+  .wa-float{display:none!important}
+  /* header */
+  .brand-text b{font-size:1.3rem!important}
+  .brand-mark{width:42px!important;height:42px!important}
+}
+/* consistent crisp corners everywhere */
+main img,main figure,#masonry button,.room-gallery button,.occ,.occ img,.travel-head,.travel,.travel-item,.specs>div,.specs div,.chips li,.room .chips li,.room .specs dd,.filters button,.gal-filters button,[class*="filter"] button,.room-quote,.romance,.romance img{border-radius:var(--lx-r)!important}
+main figure,main img,#masonry button,.occ{box-shadow:none!important}
+.chips li,.room .chips li,.tags li{background:transparent!important;border:1px solid var(--lx-line)!important}
+.room-quote,blockquote.room-quote{background:var(--lx-sand)!important}
+[class*="filter"] button{font:500 .7rem/1 var(--sans)!important;letter-spacing:.2em!important}
+.specs>div{background:var(--lx-paper)!important;border:1px solid var(--lx-line)!important;box-shadow:none!important}
+.quickbook .qb-field,.quickbook label{border-radius:0!important;background:transparent!important}.ph2-proof li{border-radius:0!important}
+.book-card .row-name{display:grid;grid-template-columns:minmax(92px,1fr) 3fr;gap:12px}
+.book-card select,.book-card input,.book-card textarea{border-radius:var(--lx-r)!important}
+/* wide frames: show whole rooms, never zoom into the bed */
+.lx-hero .hero-gallery{aspect-ratio:6/5!important;height:auto!important;max-height:none!important}
+.lx-hero .hero-head{align-self:center}
+.teaser img{aspect-ratio:4/3!important}
+.split-media img{aspect-ratio:4/3!important}
+.exp{aspect-ratio:4/5!important}
+@media (max-width:980px){.lx-hero .hero-gallery{aspect-ratio:6/5!important}}
+.book-card button[type=submit]{background:#25d366!important;border-color:#25d366!important;color:#fff!important}
+/* phones & tablets: centred, balanced hero, no empty side */
+@media (max-width:980px){
+  .lx-hero .hero-head{text-align:center!important;padding:40px 24px 10px!important;max-width:640px!important;margin:0 auto!important}
+  .lx-hero .eyebrow{justify-content:center;display:flex!important}
+  .lx-hero .eyebrow::before{display:none!important}
+  .lx-hero .hero-lead{margin-left:auto!important;margin-right:auto!important;max-width:34ch!important}
+  .lx-hero .ph2-proof{display:grid!important;grid-template-columns:1fr 1fr;max-width:460px;margin:0 auto 24px!important;border-top:1px solid var(--lx-line);border-bottom:1px solid var(--lx-line);gap:0!important}
+  .lx-hero .ph2-proof li{justify-content:center;padding:14px 8px!important}
+  .lx-hero .ph2-proof li+li{border-left:1px solid var(--lx-line)!important}
+  .lx-hero .ph2-proof li span{border-left:0!important;padding-left:0!important;text-align:left}
+  .lx-hero .hero2-cta{display:grid!important;grid-template-columns:1fr 1fr;gap:10px;max-width:460px;margin:0 auto}
+  .lx-hero .hero2-cta .btn{width:100%}
+  .lx-hero .quickbook{width:auto!important;max-width:600px!important;margin:28px auto 0!important;display:grid!important;grid-template-columns:1fr 1fr!important;padding:0!important}
+  .lx-hero .quickbook .qb-date{padding:16px!important;border-right:1px solid var(--lx-line)!important;border-bottom:1px solid var(--lx-line)!important}
+  .lx-hero .quickbook .qb-date+.qb-date{border-right:0!important}
+  .lx-hero .quickbook .qb-guests{grid-column:1/-1;padding:14px 16px!important;border:0!important;border-bottom:1px solid var(--lx-line)!important}
+  .lx-hero .quickbook .qb-btn{grid-column:1/-1;margin:0!important;width:100%;border-radius:0!important}
+  .perks{max-width:640px;margin:0 auto!important}
+  .page-hero.ph2 .ph-head{text-align:center}
+  .page-hero.ph2 .crumbs{justify-content:center}
+  .page-hero.ph2 .ph2-lead{margin-left:auto;margin-right:auto}
+  .page-hero.ph2 .ph2-proof{justify-content:center;max-width:460px;margin-left:auto!important;margin-right:auto!important}
+}
+@media (max-width:640px){.lx-hero .quickbook{margin:24px 20px 0!important}}
+/* room photos shown wide and whole */
+.teaser img{aspect-ratio:16/9!important;object-position:center!important}
+@media (max-width:980px) and (min-width:641px){.teaser-grid{grid-template-columns:1fr 1fr 1fr!important;gap:14px!important}.teaser h3{font-size:1.25rem!important}}
+/* phones & tablets: centred reviews summary, balanced grids, centred call to action */
+@media (max-width:980px){
+  #reviews .rv-summary{text-align:center;max-width:520px;margin:0 auto 36px!important}
+  #reviews .rv-summary .eyebrow{justify-content:center;display:flex!important}
+  #reviews .rv-summary .eyebrow::before{display:none!important}
+  #reviews .rv-score,#reviews .rv-google{text-align:left;margin-left:auto;margin-right:auto}
+  #reviews .rv-bars{max-width:420px;margin-left:auto!important;margin-right:auto!important}
+  #reviews .rv-nav{justify-content:center!important}
+  .exp-grid{grid-template-columns:repeat(3,1fr)!important;gap:12px!important}
+  .exp h3{font-size:1.3rem!important}
+  .exp>div{padding:16px!important}
+  .foot-cta{text-align:center;flex-direction:column;align-items:center!important;justify-content:center!important}
+  .foot-cta .eyebrow{justify-content:center;display:flex!important}
+  .foot-cta .eyebrow::before{display:none!important}
+  .foot-cta-actions{justify-content:center!important}
+  .split-text>.eyebrow,.split-text>h2{text-align:left}
+}
+@media (max-width:640px){
+  .exp-grid{grid-template-columns:1fr!important}
+  .exp{aspect-ratio:4/3!important}
+  .exp h3{font-size:1.7rem!important}
+  .foot-cta-actions{flex-direction:column;width:100%}
+  .foot-cta-actions .btn{width:100%}
+}
+@media (max-width:980px){.teaser div{text-align:center}}
+/* official brand colours for WhatsApp and social icons, refined */
+.socials{display:flex;gap:12px;flex-wrap:wrap}
+.socials .soc,.footer .socials .soc,.split-text .socials .soc,.contact-list .socials .soc{width:46px!important;height:46px!important;border-radius:50%!important;border:0!important;color:#fff!important;display:grid!important;place-items:center;box-shadow:0 0 0 3px rgba(255,255,255,.08),0 10px 20px -10px rgba(0,0,0,.45)!important;transition:transform .25s,box-shadow .25s,filter .25s}
+.socials .soc:hover{transform:translateY(-3px);filter:brightness(1.06)}
+.socials .soc .ic{width:21px;height:21px;color:#fff!important}
+.socials .soc-wa,.footer .socials .soc-wa{background:#25D366!important}
+.socials .soc-viber,.footer .socials .soc-viber{background:#7360F2!important}
+.socials .soc-ig,.footer .socials .soc-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285AEB 90%)!important}
+.socials .soc-fb,.footer .socials .soc-fb{background:#1877F2!important}
+.socials .soc-mail,.footer .socials .soc-mail{background:var(--lx-brass)!important}
+.split-text .socials .soc,.contact-list .socials .soc{box-shadow:0 10px 20px -12px rgba(0,0,0,.4)!important}
+/* WhatsApp: official green, white glyph, everywhere */
+.wa-float{background:#25D366!important;color:#fff!important}
+.mobile-bar .mb-wa,a.btn[data-wa],.book-card button[type=submit]{background:#25D366!important;border-color:#25D366!important;color:#fff!important}
+a.btn[data-wa] .ic,.mobile-bar .mb-wa .ic,.wa-float .ic{color:#fff!important}
+.foot-addr .ic{color:var(--lx-brass-2)!important}

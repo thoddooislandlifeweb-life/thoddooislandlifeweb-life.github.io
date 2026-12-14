@@ -186,7 +186,7 @@ lb.addEventListener('touchend', e => { const dx = e.changedTouches[0].clientX - 
 
 /* ---------- Room galleries ---------- */
 const ROOM_SETS = {
-  room1: ['il80', 'il13', 'il93', 'il58', 'il64', 'il57', 'il72', 'il79'],
+  room1: ['il72', 'il13', 'il93', 'il58', 'il64', 'il57', 'il80', 'il79'],
   room2: ['il63', 'il96', 'il92', 'il04', 'il05', 'il06', 'il60', 'il94'],
   room3: ['il09', 'il08', 'il95', 'il07', 'il76', 'il68', 'il69', 'il59'],
 };
@@ -350,6 +350,15 @@ if (bookForm) {
       : (occ ? `I'd like to arrange a beach dinner for a ${occ.toLowerCase()}.` : "I'd like to arrange a beach dinner.");
   }
 
+
+  /* Country list: every country, named in the page language; the WhatsApp message keeps the English name */
+  const cSel = bookForm.querySelector('[data-countries]');
+  if (cSel) {
+    const codes = 'AF AX AL DZ AS AD AO AI AG AR AM AW AU AT AZ BS BH BD BB BY BE BZ BJ BM BT BO BA BW BR BN BG BF BI CV KH CM CA KY CF TD CL CN CO KM CG CD CK CR CI HR CU CW CY CZ DK DJ DM DO EC EG SV GQ ER EE SZ ET FJ FI FR GF PF GA GM GE DE GH GI GR GL GD GP GU GT GG GN GW GY HT HN HK HU IS IN ID IR IQ IE IM IL IT JM JP JE JO KZ KE KI XK KW KG LA LV LB LS LR LY LI LT LU MO MG MW MY MV ML MT MH MQ MR MU YT MX FM MD MC MN ME MS MA MZ MM NA NR NP NL NC NZ NI NE NG KP MK NO OM PK PW PS PA PG PY PE PH PL PT PR QA RE RO RU RW WS SM ST SA SN RS SC SL SG SX SK SI SB SO ZA KR SS ES LK SD SR SE CH SY TW TJ TZ TH TL TG TO TT TN TR TM TC TV UG UA AE GB US UY UZ VU VA VE VN VG VI YE ZM ZW'.split(' ');
+    const en = new Intl.DisplayNames(['en'], { type: 'region' }), loc = new Intl.DisplayNames([RU ? 'ru' : 'en'], { type: 'region' });
+    const list = codes.map(c => ({ c, en: en.of(c), name: loc.of(c) })).sort((a, b) => a.name.localeCompare(b.name, RU ? 'ru' : 'en'));
+    list.forEach(o => { const op = document.createElement('option'); op.value = o.en; op.textContent = o.name; cSel.appendChild(op); });
+  }
   const fmt = v => v ? day(v).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }) : '-';
   bookForm.addEventListener('submit', e => {
     e.preventDefault();
@@ -357,7 +366,8 @@ if (bookForm) {
     const msg = [
       'Hello Thoddoo Island Life! I would like to book direct.',
       '',
-      `Name: ${f.name.value}`,
+      `Name: ${f.title.value} ${f.name.value}`,
+      `Country: ${f.country.value}`,
       `Check-in: ${fmt(f.in.value)}`,
       `Check-out: ${fmt(f.out.value)}${nights ? ` (${nights} nights)` : ''}`,
       `Room: ${f.room.value}`,
