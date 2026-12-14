@@ -62,7 +62,7 @@ PAGES = [
         "title": "Thoddoo Island Life | Guesthouse on Thoddoo Island, Maldives",
         "description": "Locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, 15 minutes from the beach.",
         "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, Alif Alif Atoll guesthouse, budget Maldives local island, Thoddoo bikini beach",
-        "image": "assets/il15.jpg",
+        "image": "assets/new/entrance.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
     },
     {
@@ -71,7 +71,7 @@ PAGES = [
         "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
         "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives",
         "image": "assets/il05.jpg",
-        "hero": {"slides": [('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il77.jpg', 'center 60%', 'A welcome on your bed'), ('assets/il01.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 15 minutes away')], "h1": "Our <em>rooms</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
+        "hero": {"slides": [('assets/il77.jpg', 'center 60%', 'A welcome on your bed'), ('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il01.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 15 minutes away')], "h1": "Your room <em>in the garden</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
         "parts": ["rooms", "house-rules", "contact-cta"],
     },
     {
@@ -108,7 +108,7 @@ PAGES = [
         "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
         "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Thoddoo FAQ",
         "image": "assets/island/seaplane.jpg",
-        "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Plan <em>your trip</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
+        "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Your way <em>to Thoddoo</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
         "parts": ["travel", "faq"],
         "faq_schema": True,
     },
@@ -118,7 +118,7 @@ PAGES = [
         "description": "Photos of Thoddoo Island Life: rooms, garden, food, beach dinners and the beaches, reefs and farms of Thoddoo island.",
         "keywords": "Thoddoo Island Life photos, Thoddoo guesthouse pictures, Thoddoo beach photos",
         "image": "assets/il13.jpg",
-        "hero": {"slides": [('assets/il96.jpg', '70% 40%', 'Our guesthouse, garden and balconies'), ('assets/il15.jpg', '62% 50%', 'Our entrance'), ('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha')], "h1": "Gallery", "lead": "Rooms, garden, food and island, as our guests see them."},
+        "hero": {"slides": [('assets/il96.jpg', '70% 40%', 'Our guesthouse, garden and balconies'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha')], "h1": "Life <em>on the island</em>", "lead": "Rooms, garden, food and island, as our guests see them."},
         "parts": ["gallery"],
     },
     {
@@ -126,8 +126,8 @@ PAGES = [
         "title": "Contact & Book Direct | Thoddoo Island Life, Maldives",
         "description": "Contact Thoddoo Island Life on WhatsApp to check availability and book direct. Address: Sabudheleemage, Dhilbahaaru Magu, Thoddoo 09010, Maldives.",
         "keywords": "book Thoddoo guesthouse, Thoddoo Island Life contact, Thoddoo Island Life WhatsApp, Thoddoo Island Life address",
-        "image": "assets/il15.jpg",
-        "hero": {"slides": [('assets/il15.jpg', '62% 50%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Contact &amp; <em>book direct</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
+        "image": "assets/new/entrance.jpg",
+        "hero": {"slides": [('assets/new/entrance.jpg', '50% 35%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Book direct, <em>save more</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
         "parts": ["about"],
     },
 ]
@@ -139,7 +139,7 @@ EXTRA_PAGES = [
         "title": "Privacy & Cookie Policy | Thoddoo Island Life",
         "description": "How Thoddoo Island Life's website uses cookies, local storage and external content such as Google Maps.",
         "keywords": "Thoddoo Island Life privacy policy",
-        "image": "assets/il15.jpg",
+        "image": "assets/new/entrance.jpg",
         "label": "Privacy",
         "hero": {"slides": [('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road')], "h1": "Privacy &amp; <em>cookies</em>", "lead": "Short and simple: what this website stores and why."},
         "parts": ["privacy"],
@@ -149,7 +149,7 @@ EXTRA_PAGES = [
         "title": "Page not found | Thoddoo Island Life",
         "description": "This page could not be found.",
         "keywords": "",
-        "image": "assets/il15.jpg",
+        "image": "assets/new/entrance.jpg",
         "label": "Not found",
         "noindex": True,
         "hero": {"slides": [('assets/il19.jpg', 'center 55%', 'Sunset over Thoddoo'), ('assets/island/hero-sandbank.jpg', 'center 50%', 'A sandbank near Thoddoo')], "h1": "Lost <em>at sea?</em>", "lead": "This page doesn't exist. Let's get you back to the island."},
@@ -239,7 +239,7 @@ def translate(markup, lang):
     parts = re.split(r"(<script.*?</script>)", markup, flags=re.S)
     for i in range(0, len(parts), 2):
         parts[i] = re.sub(r">([^<]+)<", text_node, parts[i])
-        parts[i] = re.sub(r'\b(alt|placeholder|aria-label|title|data-wa-text)="([^"]+)"', attr, parts[i])
+        parts[i] = re.sub(r'\b(alt|placeholder|aria-label|title|data-wa-text|data-cap)="([^"]+)"', attr, parts[i])
     return "".join(parts)
 
 
@@ -270,6 +270,9 @@ def localise_paths(markup, lang):
               'href="site.webmanifest"', 'poster="assets/'):
         markup = markup.replace(a, a.replace("assets/", "../assets/").replace("css/", "../css/")
                                 .replace("js/", "../js/").replace("site.webmanifest", "../site.webmanifest"))
+    # every entry of a srcset / imagesrcset list
+    markup = re.sub(r'((?:srcset|imagesrcset)="[^"]*)',
+                    lambda m: re.sub(r'(^|[",]\s*)(assets/)', r'\1../\2', m.group(1)), markup)
     return markup
 
 
@@ -284,7 +287,7 @@ def hotel_schema():
         "description": "Locally run guesthouse on Thoddoo island, Alif Alif Atoll, Maldives, a 15-minute walk from Thoddoo Beach.",
         "url": SITE_URL,
         "logo": SITE_URL + "assets/logo.png",
-        "image": [SITE_URL + "assets/il15.jpg", SITE_URL + "assets/il13.jpg", SITE_URL + "assets/il05.jpg"],
+        "image": [SITE_URL + "assets/new/entrance.jpg", SITE_URL + "assets/il13.jpg", SITE_URL + "assets/il05.jpg"],
         "address": ADDRESS,
         "telephone": PHONE,
         "hasMap": MAP_URL,
@@ -406,8 +409,9 @@ def head(page, lang="en"):
     pre = page["hero"]["slides"][0][0] if "hero" in page else ""
     preload = f'\n<link rel="preload" as="image" href="{pre}" fetchpriority="high">' if pre else ""
     if page["file"] == "index.html":
-        preload = ('\n<link rel="preload" as="image" href="assets/hero-manta-tall-poster.jpg" media="(max-width: 640px)" fetchpriority="high">'
-                   '\n<link rel="preload" as="image" href="assets/hero-field-wide-poster.jpg" media="(min-width: 641px)" fetchpriority="high">')
+        preload = ('\n<link rel="preload" as="image" href="assets/new/entrance-tall.jpg" '
+                   'imagesrcset="assets/new/entrance-tall-sm.jpg 700w, assets/new/entrance-tall.jpg 1200w" '
+                   'imagesizes="(max-width:980px) 92vw, 560px" fetchpriority="high">')
     return f"""<!DOCTYPE html>
 <html lang="{lang}">
 <head>
@@ -495,22 +499,32 @@ def header(page, lang="en"):
 
 
 def page_hero(page, label):
-    """Banner with breadcrumb and a slow cross-fading slideshow (guesthouse + island photos)."""
+    """Split page header: title, breadcrumb and proof on one side, a sharp framed slideshow on the other."""
     h = page["hero"]
     slides = "".join(
-        f'<div class="ph-slide{" on" if i == 0 else ""}" style="background-image:url(\'{img}\');background-position:{pos}"></div>'
+        f'<div class="ph-slide{" on" if i == 0 else ""}" style="background-image:url(\'{img}\');background-position:{pos}" data-cap="{cap}"></div>'
         for i, (img, pos, cap) in enumerate(h["slides"]))
+    n = len(h["slides"])
     on = ' class="on"'
-    dots = "".join(f'<button type="button"{on if i == 0 else ""} aria-label="Photo {i + 1}"></button>' for i in range(len(h["slides"])))
-    return f"""<section class="page-hero">
-  <div class="container ph-head">
-    <ol class="crumbs" aria-label="Breadcrumb"><li><a href="index.html">Home</a></li><li aria-current="page">{label}</li></ol>
-    <h1>{h['h1']}</h1>
-    <p>{h['lead']}</p>
-  </div>
-  <div class="ph-frame{' ph-tall' if page['file'] == 'gallery.html' else ''}">
-    <div class="ph-slides" aria-hidden="true">{slides}</div>
-    <div class="ph-dots">{dots}</div>
+    dots = "".join(f'<button type="button"{on if i == 0 else ""} aria-label="Photo {i + 1}"></button>' for i in range(n))
+    bar = (f'<div class="ph-bar"><span class="ph-cap">{h["slides"][0][2]}</span>'
+           f'<span class="ph-count"><b>01</b> / {n:02d}</span><div class="ph-dots">{dots}</div></div>') if n > 1 else ""
+    home_ic = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>'
+    return f"""<section class="page-hero ph2">
+  <div class="container ph2-grid">
+    <div class="ph-head">
+      <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="index.html">{home_ic}<span>Home</span></a></li><li aria-current="page">{label}</li></ol></nav>
+      <h1>{h['h1']}</h1>
+      <p class="ph2-lead">{h['lead']}</p>
+      <ul class="ph2-proof">
+        <li><b class="pf-bk">9.0</b><span>Booking.com<small>183 reviews</small></span></li>
+        <li><b class="pf-g">4.9<i>★</i></b><span>Google<small>43 reviews</small></span></li>
+      </ul>
+    </div>
+    <div class="ph-frame{' ph-tall' if page['file'] == 'gallery.html' else ''}">
+      <div class="ph-slides" aria-hidden="true">{slides}</div>
+      {bar}
+    </div>
   </div>
 </section>
 """
