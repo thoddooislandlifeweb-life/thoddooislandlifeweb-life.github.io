@@ -108,47 +108,7 @@ const revealer = new IntersectionObserver(entries => {
 }, { threshold: 0.12 });
 $$('.reveal').forEach(el => revealer.observe(el));
 
-/* Home hero: portrait film on phones, landscape crop of the same film on larger screens */
-const heroVideo = $('#heroVideo');
-if (heroVideo) {
-  const pre = document.documentElement.lang === 'ru' ? '../' : '';
-  const wide = window.matchMedia('(min-width: 641px)');
-  const play = v => { v.muted = true; v.play().catch(() => {}); };
-  let current = '', second = null;
-  const setHero = () => {
-    const kind = wide.matches ? 'wide' : 'tall';
-    if (kind === current) return;
-    current = kind;
-    if (second) { second.remove(); second = null; }
-    heroVideo.onended = null;
-    if (kind === 'wide') {
-      heroVideo.loop = true;
-      heroVideo.poster = `${pre}assets/hero-field-wide-poster.jpg`;
-      heroVideo.src = `${pre}assets/hero-field-wide.mp4`;
-      play(heroVideo);
-      return;
-    }
-    /* Phones: the manta clip first, then the Thoddoo aerial, then round again.
-       The aerial sits on top and fades in and out, so there is no blank frame. */
-    heroVideo.loop = false;
-    heroVideo.poster = `${pre}assets/hero-manta-tall-poster.jpg`;
-    heroVideo.src = `${pre}assets/hero-manta-tall.mp4`;
-    second = heroVideo.cloneNode(false);
-    second.removeAttribute('id');
-    second.removeAttribute('autoplay');
-    second.loop = false;
-    second.classList.add('is-hidden');
-    second.poster = `${pre}assets/hero-field-tall-poster.jpg`;
-    second.src = `${pre}assets/hero-field-tall.mp4`;
-    heroVideo.after(second);
-    const top = second;
-    heroVideo.onended = () => { top.currentTime = 0; play(top); top.classList.remove('is-hidden'); };
-    top.onended = () => { heroVideo.currentTime = 0; play(heroVideo); top.classList.add('is-hidden'); };
-    play(heroVideo);
-  };
-  setHero();
-  wide.addEventListener ? wide.addEventListener('change', setHero) : wide.addListener(setHero);
-}
+
 
 $$('video[data-autoplay]').forEach(v => {
   new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(() => {}) : v.pause(); }, { threshold: 0.3 }).observe(v);
@@ -209,7 +169,7 @@ const GALLERY = {
 const LABEL = RU
   ? { rooms: 'Номера', guesthouse: 'Гестхаус', food: 'Еда и ужины на пляже', island: 'Остров Тодду' }
   : { rooms: 'Rooms', guesthouse: 'Guesthouse', food: 'Food & beach dinners', island: 'Thoddoo island' };
-const GR = {"beach-dinner/night-canopy":0.818,"beach-dinner/sunset-canopy":0.75,"il01":1.778,"il02":1.778,"il03":1.778,"il04":1.778,"il05":1.778,"il06":1.778,"il07":1.778,"il08":1.778,"il09":1.778,"il10":1.778,"il13":1.905,"il17":1.333,"il19":1.333,"il20":1.333,"il21":1.333,"il22":1.333,"il23":1.333,"il24":1.333,"il29":1.333,"il30":1.33,"il31":1.336,"il33":1.333,"il35":1.333,"il36":1.333,"il38":1.333,"il39":1.333,"il43":1.333,"il45":1.333,"il46":1.333,"il48":2.112,"il49":1.242,"il50":1.501,"il51":1.333,"il52":1.333,"il53":1.333,"il54":1.333,"il56":1.333,"il57":1.333,"il58":1.333,"il59":1.333,"il60":1.778,"il61":1.778,"il62":1.736,"il63":1.778,"il64":1.333,"il66":1.333,"il68":1.778,"il70":0.819,"il71":1.333,"il72":1.778,"il73":1.333,"il75":1.333,"il76":1.778,"il77":1.778,"il78":1.778,"il79":1.778,"il80":1.778,"il84":0.75,"il85":0.75,"il86":0.75,"il87":0.75,"il88":0.75,"il89":0.75,"il90":1.333,"il91":0.562,"il92":1.778,"il93":1.389,"il94":1.778,"il95":1.778,"island/hero-sandbank":1.452,"island/seaplane":1.498,"island/th-turtle":0.876,"island/vaau-magu":1.779,"island/watermelon":1.5,"thoddoo-aerial":0.75,"thoddoo-beach-aerial":1.333,"thoddoo-boat-sunset":1.5,"thoddoo-lagoon":1.333,"thoddoo-palm-path":0.75,"thoddoo-palm-sunset":1.333,"thoddoo-sunset-beach":1.333,"unsplash/beach-aerial":1.5,"unsplash/clear-beach":1.333,"unsplash/farm-road-aerial":0.75,"unsplash/island-aerial":0.75,"unsplash/palm-road":0.75,"unsplash/speedboat-wake":1.333,"unsplash/swing-sunset":0.679};  // width / height of each gallery photo
+const GR = {"beach-dinner/night-canopy":0.818,"beach-dinner/sunset-canopy":0.75,"il01":1.778,"il02":1.778,"il03":1.778,"il04":1.778,"il05":1.778,"il06":1.778,"il07":1.778,"il08":1.778,"il09":1.778,"il10":1.778,"il13":1.905,"il17":1.333,"il19":1.333,"il20":1.333,"il21":1.333,"il22":1.333,"il23":1.333,"il24":1.333,"il29":1.333,"il30":1.33,"il31":1.336,"il33":1.333,"il35":1.333,"il36":1.333,"il38":1.333,"il39":1.333,"il43":1.333,"il45":1.333,"il46":1.333,"il48":2.112,"il49":1.242,"il57":1.333,"il58":1.333,"il59":1.333,"il60":1.778,"il61":1.778,"il62":1.736,"il63":1.778,"il64":1.333,"il66":1.333,"il68":1.778,"il70":0.819,"il71":1.333,"il72":1.778,"il73":1.333,"il75":1.333,"il76":1.778,"il77":1.778,"il78":1.778,"il79":1.778,"il80":1.778,"il84":0.75,"il85":0.75,"il86":0.75,"il87":0.75,"il89":0.75,"il90":1.333,"il91":0.562,"il92":1.778,"il93":1.389,"il94":1.778,"il95":1.778};  // width / height of each gallery photo
 const masonry = $('#masonry');
 if (masonry) {
   const moreBtn = $('#moreBtn');
@@ -350,6 +310,25 @@ if (bookForm) {
       : (occ ? `I'd like to arrange a beach dinner for a ${occ.toLowerCase()}.` : "I'd like to arrange a beach dinner.");
   }
 
+
+  /* Instant booking: Booking.com with the guest's dates and party pre-filled */
+  const inst = bookForm.querySelector('[data-instant]');
+  if (inst) {
+    const upd = () => {
+      const u = new URL(BOOKING_URL);
+      if (f.in.value) u.searchParams.set('checkin', f.in.value);
+      if (f.out.value) u.searchParams.set('checkout', f.out.value);
+      u.searchParams.set('group_adults', Math.max(1, parseInt(f.adults.value, 10) || 1));
+      u.searchParams.set('group_children', Math.max(0, parseInt(f.kids.value, 10) || 0));
+      u.searchParams.set('no_rooms', 1);
+      u.searchParams.set('lang', RU ? 'ru' : 'en-gb');
+      inst.href = u.toString();
+    };
+    ['change', 'input'].forEach(ev => bookForm.addEventListener(ev, upd));
+    bookForm.addEventListener('click', () => setTimeout(upd, 0));
+    inst.addEventListener('click', () => { upd(); track('booking_com_instant', { from: 'contact_form' }); });
+    upd();
+  }
 
   /* Country list: every country, named in the page language; the WhatsApp message keeps the English name */
   const cSel = bookForm.querySelector('[data-countries]');

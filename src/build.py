@@ -98,8 +98,8 @@ PAGES = [
         "title": "Thoddoo Island & Things to Do | Thoddoo Island Life",
         "description": "Thoddoo, the green side of the Maldives: the Wow Road, Masjidhul Aisha, bikini beaches, turtles on the reef, fruit farms and sandbank trips from our tour desk.",
         "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, manta snorkelling Maldives, Thoddoo farms, watermelon island Maldives, North Ari Atoll excursions, best local island Maldives",
-        "image": "assets/island/vaau-magu.jpg",
-        "hero": {"slides": [('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha, Valhu Magu'), ('assets/unsplash/clear-beach.jpg', 'center 55%', 'Thoddoo bikini beach'), ('assets/thoddoo-lagoon.jpg', 'center 50%', 'The lagoon and reef around Thoddoo')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
+        "image": "assets/il44.jpg",
+        "hero": {"slides": [('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/il20.jpg', 'center 55%', 'Sunset on the west coast'), ('assets/il26.jpg', 'center 55%', 'Lazy afternoons on the beach')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
         "parts": ["island-intro", "experiences", "contact-cta"],
     },
     {
@@ -107,8 +107,8 @@ PAGES = [
         "title": "Plan Your Trip: How to Get to Thoddoo | Thoddoo Island Life",
         "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
         "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Velana airport to Thoddoo, Thoddoo FAQ, Maldives local island rules, Maldives travel tips 2027",
-        "image": "assets/island/seaplane.jpg",
-        "hero": {"slides": [('assets/island/seaplane.jpg', 'center 55%', 'Seaplane to Thoddoo, about 20 minutes'), ('assets/unsplash/speedboat-wake.jpg', 'center 60%', 'Shared speedboat from Malé airport'), ('assets/thoddoo-beach-aerial.jpg', 'center 50%', 'Thoddoo from the air')], "h1": "Your way <em>to Thoddoo</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
+        "image": "assets/il27.jpg",
+        "hero": {"slides": [('assets/il27.jpg', 'center 50%', 'Speedboat transfer to Thoddoo'), ('assets/il43.jpg', 'center 55%', 'Thoddoo beach')], "h1": "Your way <em>to Thoddoo</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
         "parts": ["travel", "faq"],
         "faq_schema": True,
     },
@@ -127,7 +127,7 @@ PAGES = [
         "description": "Contact Thoddoo Island Life on WhatsApp to check availability and book direct. Address: Sabudheleemage, Dhilbahaaru Magu, Thoddoo 09010, Maldives.",
         "keywords": "book Thoddoo guesthouse, Thoddoo Island Life contact, Thoddoo Island Life WhatsApp, Thoddoo Island Life address, book direct Maldives guesthouse, best price Thoddoo",
         "image": "assets/new/entrance.jpg",
-        "hero": {"slides": [('assets/new/entrance.jpg', '50% 35%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/aisha-mosque.jpg', 'center 45%', "Masjidhul Aisha, in the village centre"), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Book direct, <em>save more</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
+        "hero": {"slides": [('assets/new/entrance.jpg', '50% 35%', 'Sabudheleemage, Dhilbahaaru Magu'), ('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/il03.jpg', 'center 55%', 'Our tropical garden'), ('assets/il44.jpg', 'center 55%', "Thoddoo beach, 15 minutes' walk")], "h1": "Book direct, <em>save more</em>", "lead": "Send your dates and we'll reply personally on WhatsApp."},
         "parts": ["about"],
     },
 ]
@@ -141,7 +141,7 @@ EXTRA_PAGES = [
         "keywords": "Thoddoo Island Life privacy policy",
         "image": "assets/new/entrance.jpg",
         "label": "Privacy",
-        "hero": {"slides": [('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/island/vaau-magu.jpg', 'center 55%', 'Vaau Magu, the Wow Road')], "h1": "Privacy &amp; <em>cookies</em>", "lead": "Short and simple: what this website stores and why."},
+        "hero": {"slides": [('assets/il13.jpg', 'center 55%', 'Our garden'), ('assets/il10.jpg', 'center 50%', 'Your terrace in the garden')], "h1": "Privacy &amp; <em>cookies</em>", "lead": "Short and simple: what this website stores and why."},
         "parts": ["privacy"],
     },
     {
@@ -152,7 +152,7 @@ EXTRA_PAGES = [
         "image": "assets/new/entrance.jpg",
         "label": "Not found",
         "noindex": True,
-        "hero": {"slides": [('assets/il19.jpg', 'center 55%', 'Sunset over Thoddoo'), ('assets/island/hero-sandbank.jpg', 'center 50%', 'A sandbank near Thoddoo')], "h1": "Lost <em>at sea?</em>", "lead": "This page doesn't exist. Let's get you back to the island."},
+        "hero": {"slides": [('assets/il19.jpg', 'center 55%', 'Sunset over Thoddoo'), ('assets/il44.jpg', 'center 55%', 'A sandbank near Thoddoo')], "h1": "Lost <em>at sea?</em>", "lead": "This page doesn't exist. Let's get you back to the island."},
         "parts": ["notfound"],
     },
 ]

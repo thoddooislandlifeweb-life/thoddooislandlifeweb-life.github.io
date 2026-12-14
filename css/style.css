@@ -1060,7 +1060,7 @@ h3{font-size:clamp(1.25rem,1.9vw,1.55rem)}
    ===================================================================== */
 .footer{background:#f3f1ec;color:#5b6a63;border-top:1px solid #e6e3dc}
 .footer::before{content:none}
-.foot-cta{position:relative;margin-top:clamp(48px,6vw,80px);padding:clamp(40px,5vw,64px) clamp(24px,5vw,64px);border:0;border-radius:28px;overflow:hidden;isolation:isolate;background:url('../assets/unsplash/clear-beach.jpg') center 55%/cover;color:#fff}
+.foot-cta{position:relative;margin-top:clamp(48px,6vw,80px);padding:clamp(40px,5vw,64px) clamp(24px,5vw,64px);border:0;border-radius:28px;overflow:hidden;isolation:isolate;background:url('../assets/il43.jpg') center 55%/cover;color:#fff}
 .foot-cta::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(6,30,24,.72),rgba(6,30,24,.25))}
 .foot-cta .eyebrow.light{color:rgba(255,255,255,.85)}
 .foot-cta h2{color:#fff}
@@ -1540,7 +1540,7 @@ blockquote.pull cite::before{flex-basis:36px;background:var(--p-gold)}
 
 /* Beach dinner hero: a crystal-clear Maldivian lagoon behind the two framed photos */
 @media (min-width:768px){
-  .ph-frame:has(.ph-slide[style*="canopy-sea"])::before{inset:0;filter:none;background:linear-gradient(180deg,rgba(4,38,54,.08),rgba(4,38,54,.34)),url('../assets/beach-dinner/maldives-water.jpg') center 60%/cover}
+  .ph-frame:has(.ph-slide[style*="canopy-sea"])::before{inset:0;filter:none;background:linear-gradient(180deg,rgba(4,38,54,.08),rgba(4,38,54,.34)),linear-gradient(160deg,#5fc4c9 0%,#1f8fa3 45%,#0c5b74 100%)}
 }
 
 /* =====================================================================
@@ -2215,3 +2215,44 @@ a.btn[data-wa] .ic,.mobile-bar .mb-wa .ic,.wa-float .ic{color:#fff!important}
   .page-hero.ph2 .ph2-proof li span{text-align:left;border-left:0!important;padding-left:0!important}
   .section .container>.eyebrow,.section-head{text-align:center}
 }
+
+/* === Phone header: keep the menu / close button always on screen === */
+@media (max-width:980px){
+  .site-header .nav{display:flex!important;align-items:center;gap:10px!important;width:auto!important;max-width:none!important;margin:0!important;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left))!important;box-sizing:border-box}
+  .site-header .brand{flex:1 1 auto!important;min-width:0!important;overflow:hidden;gap:10px!important}
+  .site-header .brand-text{min-width:0;overflow:hidden}
+  .site-header .brand-text b{white-space:nowrap;overflow:hidden;text-overflow:clip;font-size:clamp(1rem,4.6vw,1.3rem)!important}
+  .site-header .brand-text small{letter-spacing:.3em!important}
+  .site-header .brand-mark{flex:none;width:clamp(34px,10vw,42px)!important;height:clamp(34px,10vw,42px)!important}
+  .site-header .lang-switch{flex:none;margin-left:auto}
+  .site-header .menu-btn{flex:none!important;margin:0 -6px 0 0!important;padding:10px 6px!important;width:auto}
+}
+@media (max-width:370px){.site-header .lang-switch a{padding:5px 7px!important;font-size:.6rem!important}.site-header .brand-text small{display:none!important}}
+@media (max-width:330px){.site-header .lang-switch{display:none!important}}
+/* menu footer buttons: solid, clearly readable */
+@media (max-width:980px){
+  .nav-links .nav-extra{gap:10px!important}
+  .nav-links .nav-extra a,.site-header.scrolled .nav-links .nav-extra a{opacity:1!important;border-radius:3px!important;min-height:52px!important;font:500 .78rem/1 var(--sans)!important;letter-spacing:.16em!important;text-transform:uppercase}
+  .nav-links .nav-extra .btn-light,.site-header.scrolled .nav-links .nav-extra .btn-light{background:#123c33!important;border:1px solid #123c33!important;color:#fff!important}
+  .nav-links .nav-extra .btn-ghost,.site-header.scrolled .nav-links .nav-extra .btn-ghost{background:#25D366!important;border:1px solid #25D366!important;color:#fff!important}
+  body.menu-open .cookie-banner,body.menu-open #cookies,body.menu-open .wa-float{display:none!important}
+}
+/* Thoddoo highlights: clean even 2x2 grid */
+.hl-grid{display:grid!important;grid-template-columns:repeat(2,1fr)!important;gap:14px!important;columns:auto!important}
+.hl-grid .hl{width:auto!important;margin:0!important;border-radius:3px!important;order:0!important;aspect-ratio:4/3;overflow:hidden}
+.hl-grid .hl img{width:100%!important;height:100%!important;aspect-ratio:auto!important;object-fit:cover!important}
+@media (max-width:640px){.hl-grid{gap:8px!important}}
+/* never let anything widen the page on small phones / large phone text */
+html,body{overflow-x:clip;max-width:100%}
+@media (max-width:980px){
+  .ph-head{min-width:0!important;max-width:100%!important}
+  .ph-head h1{overflow-wrap:break-word;hyphens:auto}
+  .ph-head .ph2-proof{flex-wrap:wrap!important;justify-content:center;row-gap:10px}
+  :has(> .ph-head){grid-template-columns:minmax(0,1fr)!important;min-width:0}
+  .site-header,.site-header .nav-wrap{max-width:100vw!important}
+}
+@media (max-width:980px){body.menu-open .nav-links .nav-extra,body.menu-open .nav-links li.nav-extra{animation:none!important;opacity:1!important}}
+.instant-or{display:flex;align-items:center;gap:14px;margin:14px 0 10px!important;color:var(--lx-body,#6b6b63);font:500 .7rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase}
+.instant-or::before,.instant-or::after{content:"";flex:1;height:1px;background:rgba(29,38,34,.15)}
+.instant-book{background:#003580!important;border-color:#003580!important;color:#fff!important;gap:10px}
+.instant-book:hover{background:#00224f!important}
