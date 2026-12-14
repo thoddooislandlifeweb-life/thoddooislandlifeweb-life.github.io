@@ -59,10 +59,10 @@ NAV = [
 PAGES = [
     {
         "file": "index.html",
-        "title": "Thoddoo Island Life | Guesthouse on Thoddoo Island, Maldives",
-        "description": "Locally run guesthouse on Thoddoo island, Maldives: garden and balcony rooms, fresh-fruit breakfasts, harbour pick-up and island trips, 15 minutes from the beach.",
+        "title": "Thoddoo Island Life | Boutique Guesthouse on Thoddoo, Maldives",
+        "description": "Boutique garden guesthouse on Thoddoo, Maldives. Rated 9.0 on Booking.com and 4.9 on Google: garden and balcony rooms, island breakfasts, harbour pick-up, near the bikini beach.",
         "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, Alif Alif Atoll guesthouse, budget Maldives local island, Thoddoo bikini beach",
-        "image": "assets/new/entrance.jpg",
+        "image": "assets/new/frontage.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
     },
     {
@@ -452,7 +452,7 @@ def head(page, lang="en"):
 <link rel="manifest" href="site.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 """
 
