@@ -2053,3 +2053,9 @@ blockquote.pull cite{font:500 .64rem/1 var(--sans)!important;letter-spacing:.24e
 .romance{background:var(--lx-green)!important}
 .split-text .socials .soc,.contact-list .socials .soc{background:transparent!important;border:1px solid var(--lx-line)!important;color:var(--lx-ink)!important;box-shadow:none!important}
 .map{border-radius:var(--lx-r)!important;background:var(--lx-sand)!important;box-shadow:none!important;border:1px solid var(--lx-line)}
+/* photo slideshows: no captions, just a quiet indicator */
+.ph-cap,.ph-count{display:none!important}
+.ph-bar{background:none!important;border:0!important;justify-content:flex-end!important;left:auto!important;right:20px!important;bottom:20px!important;padding:0!important;width:auto!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.ph-dots button{box-shadow:0 0 6px rgba(0,0,0,.35)}
+@media (min-width:981px){.lx-hero .ph-bar{bottom:72px!important;right:28px!important}}
+.cookies,.popup-card{border-radius:var(--lx-r)!important}.cookies h4,.popup-card h3{font-family:var(--serif)!important}
