@@ -204,7 +204,7 @@ const GALLERY = {
   guesthouse: ['new/entrance', 'il13', 'il01', 'il10', 'il62', 'il48', 'il61', 'il03', 'il02'],
   rooms: ['il05', 'il80', 'il63', 'il04', 'il09', 'il64', 'il06', 'il58', 'il60', 'il93', 'il07', 'il77', 'il94', 'il57', 'il08', 'il79', 'il92', 'il76', 'il66', 'il68', 'il72', 'il78', 'il95', 'il59'],
   food: ['beach-dinner/sunset-canopy', 'beach-dinner/night-canopy', 'il75', 'il70', 'il49', 'il24', 'il33', 'il23', 'il73', 'il36', 'il71', 'il85', 'il89', 'il86', 'il90', 'il29', 'il35', 'il21', 'il22', 'il30', 'il91'],
-  island: ['unsplash/island-aerial', 'island/vaau-magu', 'unsplash/beach-aerial', 'unsplash/clear-beach', 'il19', 'unsplash/farm-road-aerial', 'island/th-turtle', 'unsplash/swing-sunset', 'il38', 'unsplash/palm-road', 'unsplash/speedboat-wake', 'island/watermelon', 'il20', 'island/hero-sandbank', 'island/seaplane', 'il53', 'il52', 'il56', 'thoddoo-palm-sunset', 'il51', 'thoddoo-beach-aerial', 'il54', 'il87', 'thoddoo-sunset-beach', 'il50', 'thoddoo-aerial', 'il43', 'thoddoo-boat-sunset', 'il88', 'il46', 'thoddoo-palm-path', 'il31', 'thoddoo-lagoon', 'il45', 'il84', 'il39', 'il17'],
+  island: ['il19', 'il38', 'il20', 'il87', 'il43', 'il46', 'il31', 'il45', 'il84', 'il39', 'il17'],
 };
 const LABEL = RU
   ? { rooms: 'Номера', guesthouse: 'Гестхаус', food: 'Еда и ужины на пляже', island: 'Остров Тодду' }

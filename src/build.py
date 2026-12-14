@@ -118,7 +118,7 @@ PAGES = [
         "description": "Photos of Thoddoo Island Life: rooms, garden, food, beach dinners and the beaches, reefs and farms of Thoddoo island.",
         "keywords": "Thoddoo Island Life photos, Thoddoo guesthouse pictures, Thoddoo beach photos",
         "image": "assets/il13.jpg",
-        "hero": {"slides": [('assets/il96.jpg', '70% 40%', 'Our guesthouse, garden and balconies'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/island/aisha-mosque.jpg', 'center 45%', 'Masjidhul Aisha')], "h1": "Life <em>on the island</em>", "lead": "Rooms, garden, food and island, as our guests see them."},
+        "hero": {"slides": [('assets/il96.jpg', '70% 40%', 'Our guesthouse, garden and balconies'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/il38.jpg', 'center 55%', 'Sunset on Thoddoo beach')], "h1": "Life <em>on the island</em>", "lead": "Rooms, garden, food and island, as our guests see them."},
         "parts": ["gallery"],
     },
     {
