@@ -25,6 +25,18 @@
       <p class="eyebrow">Book direct</p>
       <h3>Check availability</h3>
       <p class="small">Send your dates and we'll reply on WhatsApp with prices and transfer options.</p>
+      <div class="row-name">
+        <label>Title
+          <select name="title" required>
+            <option value="Mr">Mr</option>
+            <option value="Mrs">Mrs</option>
+            <option value="Ms">Ms</option>
+            <option value="Miss">Miss</option>
+            <option value="Dr">Dr</option>
+          </select>
+        </label>
+        <label>Full name<input type="text" name="name" required autocomplete="name"></label>
+      </div>
       <div class="row2">
         <label>Check-in<input type="date" name="in" required></label>
         <label>Check-out<input type="date" name="out" required></label>
@@ -40,18 +52,6 @@
       <div class="row2">
         <label>Adults<input type="number" name="adults" min="1" max="8" value="2"></label>
         <label>Children<input type="number" name="kids" min="0" max="6" value="0"></label>
-      </div>
-      <div class="row-name">
-        <label>Title
-          <select name="title" required>
-            <option value="Mr">Mr</option>
-            <option value="Mrs">Mrs</option>
-            <option value="Ms">Ms</option>
-            <option value="Miss">Miss</option>
-            <option value="Dr">Dr</option>
-          </select>
-        </label>
-        <label>Full name<input type="text" name="name" required autocomplete="name"></label>
       </div>
       <label>Country
         <select name="country" required data-countries autocomplete="country"><option value="" disabled selected>Select your country</option></select>

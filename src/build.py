@@ -99,7 +99,7 @@ PAGES = [
         "description": "Thoddoo, the green side of the Maldives: the Wow Road, Masjidhul Aisha, bikini beaches, turtles on the reef, fruit farms and sandbank trips from our tour desk.",
         "keywords": "Thoddoo island, things to do in Thoddoo, Vaau Magu, Wow Road Thoddoo, Masjidhul Aisha, Thoddoo bikini beach, Thoddoo snorkelling, Thoddoo turtles, Thoddoo sandbank, manta snorkelling Maldives, Thoddoo farms, watermelon island Maldives, North Ari Atoll excursions, best local island Maldives",
         "image": "assets/il44.jpg",
-        "hero": {"slides": [('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/il20.jpg', 'center 55%', 'Sunset on the west coast'), ('assets/il26.jpg', 'center 55%', 'Lazy afternoons on the beach')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
+        "hero": {"slides": [('assets/il45.jpg', 'center 60%', 'Coconut palms at sunset on Thoddoo'), ('assets/il44.jpg', 'center 55%', 'Thoddoo beach'), ('assets/il20.jpg', 'center 55%', 'Sunset on the west coast')], "h1": "Thoddoo, <em>the green side</em>", "lead": "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef."},
         "parts": ["island-intro", "experiences", "contact-cta"],
     },
     {
@@ -567,7 +567,6 @@ FOOTER = f"""<footer class="footer">
         <a class="soc soc-viber" href="#" data-viber aria-label="Viber"><i class="ic ic-viber"></i></a>
         <a class="soc soc-ig" href="{INSTAGRAM_URL}" data-ig target="_blank" rel="noopener" aria-label="Instagram"><i class="ic ic-ig"></i></a>
         <a class="soc soc-fb" href="{FACEBOOK_URL}" data-fb target="_blank" rel="noopener" aria-label="Facebook"><i class="ic ic-fb"></i></a>
-        <a class="soc soc-mail" href="#" data-mail aria-label="Email"><i class="ic ic-mail"></i></a>
       </div>
     </div>
   </div>

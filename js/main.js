@@ -195,35 +195,16 @@ if (masonry) {
     justify();
     $$('img', masonry).forEach(im => { if (!im.complete) im.addEventListener('load', justify, { once: true }); });
   };
-  /* Lay the photos out in straight rows: every photo in a row has the same height and shows in full */
-  let raf = 0;
+  /* Straight, full rows: each photo grows in proportion to its shape, so every row fills the width,
+     photos in a row share one height and nothing is cropped (layout done by CSS, no measuring) */
   function justify() {
-    cancelAnimationFrame(raf);
-    raf = requestAnimationFrame(() => {
-      const items = [...masonry.children], W = masonry.clientWidth;
-      if (!W || !items.length) return;
-      const gap = W > 640 ? 14 : 8, target = W > 900 ? 240 : W > 560 ? 190 : 130;
-      const ratio = b => { const im = b.firstElementChild; return (im && im.naturalWidth ? im.naturalWidth / im.naturalHeight : GR[b.dataset.k]) || 1.5; };
-      const place = (row, sum, last) => {
-        const inner = W - gap * (row.length - 1);
-        let h = inner / sum;
-        const fill = !last || h <= target * 1.2;
-        if (!fill) h = target;
-        let used = 0;
-        row.forEach((b, i) => {
-          const w = fill && i === row.length - 1 ? inner - used : Math.round(ratio(b) * h);
-          used += w; b.style.width = w + 'px'; b.style.height = Math.round(h) + 'px';
-        });
-      };
-      let row = [], sum = 0;
-      items.forEach(b => {
-        row.push(b); sum += ratio(b);
-        if (sum * target + gap * (row.length - 1) >= W) { place(row, sum, false); row = []; sum = 0; }
-      });
-      if (row.length) place(row, sum, true);
+    [...masonry.children].forEach(b => {
+      const im = b.firstElementChild;
+      const r = (im && im.naturalWidth ? im.naturalWidth / im.naturalHeight : GR[b.dataset.k]) || 1.5;
+      b.style.setProperty('--r', r.toFixed(4));
+      b.style.width = ''; b.style.height = '';
     });
   }
-  window.addEventListener('resize', justify, { passive: true });
   $$('.filters button').forEach(btn => btn.addEventListener('click', () => {
     $$('.filters button').forEach(b => b.classList.remove('on'));
     btn.classList.add('on'); filter = btn.dataset.filter; shown = 24; render();
