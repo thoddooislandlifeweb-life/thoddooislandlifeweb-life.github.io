@@ -2202,3 +2202,16 @@ main figure,main img,#masonry button,.occ{box-shadow:none!important}
 .mobile-bar .mb-wa,a.btn[data-wa],.book-card button[type=submit]{background:#25D366!important;border-color:#25D366!important;color:#fff!important}
 a.btn[data-wa] .ic,.mobile-bar .mb-wa .ic,.wa-float .ic{color:#fff!important}
 .foot-addr .ic{color:var(--lx-brass-2)!important}
+/* phones & tablets: every page header centred */
+@media (max-width:980px){
+  .page-hero.ph2 .ph2-grid{text-align:center}
+  .page-hero.ph2 .ph-head,.page-hero.ph2 .ph-head>*{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+  .page-hero.ph2 nav{display:flex;justify-content:center}
+  .page-hero.ph2 h1{text-align:center!important}
+  .page-hero.ph2 .ph2-lead{max-width:34ch!important;padding:0!important}
+  .page-hero.ph2 .ph2-proof{display:grid!important;grid-template-columns:1fr 1fr;border-top:1px solid var(--lx-line);border-bottom:1px solid var(--lx-line);gap:0!important}
+  .page-hero.ph2 .ph2-proof li{justify-content:center;padding:14px 8px!important}
+  .page-hero.ph2 .ph2-proof li+li{border-left:1px solid var(--lx-line)!important}
+  .page-hero.ph2 .ph2-proof li span{text-align:left;border-left:0!important;padding-left:0!important}
+  .section .container>.eyebrow,.section-head{text-align:center}
+}

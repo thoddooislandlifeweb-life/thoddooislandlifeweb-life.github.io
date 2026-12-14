@@ -71,7 +71,7 @@ PAGES = [
         "description": "Three room types at Thoddoo Island Life: deluxe double with garden terrace, room with balcony and a family room. Air conditioning, private bathroom, free Wi-Fi.",
         "keywords": "Thoddoo rooms, Thoddoo Island Life rooms, deluxe double room Thoddoo, room with balcony Thoddoo, family room Thoddoo Maldives, air-conditioned room Maldives local island, cheap hotel rooms Maldives, Thoddoo accommodation",
         "image": "assets/il05.jpg",
-        "hero": {"slides": [('assets/il77.jpg', 'center 60%', 'A welcome on your bed'), ('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il01.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/unsplash/beach-aerial.jpg', 'center 50%', 'Bikini beach, 15 minutes away')], "h1": "Your room <em>in the garden</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
+        "hero": {"slides": [('assets/il05.jpg', 'center 55%', 'A welcome on your bed'), ('assets/il14.jpg', 'center 55%', 'Garden terrace rooms'), ('assets/il01.jpg', 'center 60%', 'Rooms around the tropical garden'), ('assets/il44.jpg', 'center 55%', 'Bikini beach, 15 minutes away')], "h1": "Your room <em>in the garden</em>", "lead": "Spacious, spotless rooms around a tropical garden, each with its own terrace or balcony."},
         "parts": ["rooms", "house-rules", "contact-cta"],
     },
     {
@@ -397,6 +397,10 @@ def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False) + "</script>"
 
 
+import hashlib as _hl
+ASSET_V = _hl.md5((ROOT / "css" / "style.css").read_bytes() + (ROOT / "js" / "main.js").read_bytes()).hexdigest()[:8]
+
+
 def head(page, lang="en"):
     e = html.escape
     img = SITE_URL + page["image"]
@@ -453,7 +457,7 @@ def head(page, lang="en"):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v={ASSET_V}">
 """
 
 
@@ -611,7 +615,7 @@ FOOTER = f"""<footer class="footer">
   <a href="privacy.html">Privacy &amp; cookie policy</a>
 </div>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v={ASSET_V}"></script>
 </body>
 </html>
 """
