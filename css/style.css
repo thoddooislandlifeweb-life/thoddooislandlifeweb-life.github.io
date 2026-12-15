@@ -2470,3 +2470,17 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .foot-cta h2{text-shadow:0 2px 6px rgba(0,0,0,.4),0 6px 24px rgba(0,0,0,.35)}
 .foot-cta h2 em{color:#f3dfb2!important}
 .footer .foot-cta h2 em,.site-footer .foot-cta h2 em,footer .foot-cta h2 em,.foot-cta h2 em{color:#ffe7b8!important}
+/* tablets & phone "desktop site" mode (641–1100px): balanced three-up grids, centred guest counters */
+@media (min-width:641px) and (max-width:1100px){
+  .teaser-grid{grid-template-columns:repeat(3,1fr)!important;gap:16px!important}
+  .teaser-grid>*{grid-column:auto!important;max-width:none!important;width:auto!important;justify-self:stretch!important}
+  .exp-grid{grid-template-columns:repeat(3,1fr)!important;gap:14px!important}
+  .exp-grid>*{grid-column:auto!important;max-width:none!important;width:auto!important;justify-self:stretch!important;aspect-ratio:3/4!important}
+  .reasons{grid-template-columns:repeat(3,1fr)!important}
+  .reasons>*{border-bottom:0!important}
+  .lx-hero .quickbook{max-width:680px!important;margin-left:auto!important;margin-right:auto!important}
+  .lx-hero .quickbook .qb-guests{display:flex!important;justify-content:center!important;padding:14px 24px!important}
+  .lx-hero .quickbook .qb-steps{display:flex!important;flex-direction:row!important;justify-content:center!important;gap:56px!important;width:auto!important}
+  .lx-hero .quickbook .stepper{gap:12px!important}
+}
+@media (min-width:641px) and (max-width:1100px){.teaser{text-align:center}.teaser .eyebrow{justify-content:center}}
