@@ -2452,3 +2452,12 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 /* phone bar: ocean teal Book direct */
 .mobile-bar .mb-book{background:#0f5f6b!important;color:#fff!important;border:1px solid #0f5f6b!important;font-weight:600!important;box-shadow:0 6px 18px -10px rgba(15,95,107,.7)!important}
 .mobile-bar .mb-book:hover,.mobile-bar .mb-book:active{background:#0c4f59!important}
+/* booking bar dates: standard field with calendar icon */
+.lx-hero .quickbook .qb-date{display:flex!important;align-items:center!important;gap:12px;position:relative}
+.lx-hero .quickbook .qb-date .qb-text{flex:1;min-width:0}
+.lx-hero .quickbook .qb-date .ic{display:inline-block!important;order:2;flex:none;width:22px!important;height:22px!important;background-color:#a4834f!important;opacity:1!important;margin:0!important}
+.lx-hero .quickbook .qb-date .qb-text b{font:400 1rem/1.25 var(--sans)!important;color:#8a8273!important;letter-spacing:.01em}
+.lx-hero .quickbook .qb-date.set .qb-text b{color:#1d2a26!important;font-weight:500!important}
+.lx-hero .quickbook .qb-date:hover .ic{background-color:#123c33!important}
+@media (max-width:640px){.tx-card .tx-link{letter-spacing:.12em!important;font-size:.68rem!important;padding:15px 14px!important;text-align:center}
+ html[lang=ru] .eyebrow{letter-spacing:.18em!important}}
