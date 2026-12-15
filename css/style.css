@@ -2355,3 +2355,15 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .site-header .brand-text b{font-weight:600!important;letter-spacing:.012em!important;color:#123c33!important}
 .site-header .brand-text b i{font-style:italic;font-weight:500!important;color:#a4834f!important;letter-spacing:.01em}
 .site-header .brand-text small{color:#7d6a4c!important;font-weight:500!important}
+/* transfer cards: proper button instead of underlined link */
+.tx-card .tx-link{text-decoration:none!important;border:1px solid #123c33!important;border-radius:2px;padding:15px 26px!important;justify-content:center;transition:background .25s,color .25s}
+.tx-card .tx-link:hover,.tx-card .tx-link:focus-visible{background:#123c33!important;color:#f6f1e7!important}
+@media (max-width:640px){.tx-card .tx-link{align-self:stretch;width:100%}}
+/* transfers: photo-less private launch card in deep green */
+.tx-card figure img{aspect-ratio:10/7;object-fit:cover;width:100%;height:auto}
+.tx-card.tx-plain{background:#123c33;border-color:#123c33;color:#f1e7d4;justify-content:center}
+.tx-card.tx-plain .tx-body{justify-content:center;flex:1}
+.tx-card.tx-plain h3{color:#fff}.tx-card.tx-plain p{color:#e5dccb}.tx-card.tx-plain .tx-tag{color:#c6a774}
+.tx-card.tx-plain .tx-facts li{border-color:rgba(241,231,212,.45);color:#f1e7d4}
+.tx-card.tx-plain .tx-link{border-color:#c6a774!important;color:#f1e7d4!important}
+.tx-card.tx-plain .tx-link:hover{background:#c6a774!important;color:#123c33!important}
