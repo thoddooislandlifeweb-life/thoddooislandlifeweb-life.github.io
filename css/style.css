@@ -2527,3 +2527,6 @@ html[lang=ru] .ph-head h1{font-size:clamp(2.1rem,4.2vw,3.5rem)!important;overflo
  .popup .pp-lead{font-size:.84rem!important}
  .popup .pp-cta{padding:14px 16px!important}
 }
+
+/* phone popup: no tick list, desktop keeps it */
+@media (max-width:640px){.popup .pp-perks{display:none!important}}
