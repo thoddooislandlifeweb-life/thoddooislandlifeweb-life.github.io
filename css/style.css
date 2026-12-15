@@ -2449,3 +2449,6 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .cookies.ck .ck-no:hover{border-color:#123c33!important}
 .cookies.ck .ck-link{font-size:.8rem;color:#7d6a4c!important;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:640px){.cookies.ck{left:12px!important;right:12px!important;bottom:calc(84px + env(safe-area-inset-bottom))!important;width:auto!important;max-width:none!important;text-align:center!important;padding:20px 18px 16px!important}.cookies.ck .ck-head{justify-content:center}}
+/* phone bar: ocean teal Book direct */
+.mobile-bar .mb-book{background:#0f5f6b!important;color:#fff!important;border:1px solid #0f5f6b!important;font-weight:600!important;box-shadow:0 6px 18px -10px rgba(15,95,107,.7)!important}
+.mobile-bar .mb-book:hover,.mobile-bar .mb-book:active{background:#0c4f59!important}
