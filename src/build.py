@@ -486,13 +486,13 @@ def header(page, lang="en"):
     </a>
     <ul class="nav-links" id="navLinks">
 {links}
-      <li class="nav-extra"><a class="btn btn-light" href="contact.html#book">Book direct</a><a class="btn btn-ghost" href="#" data-wa><i class="ic ic-wa"></i>WhatsApp</a></li>
+      <li class="nav-extra"><a class="btn btn-light" href="contact.html#book">Book Direct</a><a class="btn btn-ghost" href="#" data-wa><i class="ic ic-wa"></i>WhatsApp</a></li>
     </ul>
     <div class="lang-switch" aria-label="Language">
       <a href="{'../' if lang == 'ru' else ''}{page['file']}" hreflang="en" lang="en"{' aria-current="true"' if lang == 'en' else ''}>EN</a>
       <a href="{'' if lang == 'ru' else 'ru/'}{page['file']}" hreflang="ru" lang="ru"{' aria-current="true"' if lang == 'ru' else ''}>RU</a>
     </div>
-    <a class="btn btn-dark nav-cta" href="contact.html#book">Book direct</a>
+    <a class="btn btn-dark nav-cta" href="contact.html#book">Book Direct</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
@@ -580,7 +580,7 @@ FOOTER = f"""<footer class="footer">
 <a class="wa-float" href="#" data-wa aria-label="Chat with us on WhatsApp"><i class="ic ic-wa"></i></a>
 <div class="mobile-bar">
   <a href="#" data-wa class="mb-wa"><i class="ic ic-wa"></i>WhatsApp</a>
-  <a href="contact.html#book" class="mb-book">Book direct</a>
+  <a href="contact.html#book" class="mb-book">Book Direct</a>
 </div>
 
 <div class="lightbox" id="lightbox" hidden>
