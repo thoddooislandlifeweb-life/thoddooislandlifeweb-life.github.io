@@ -2514,3 +2514,16 @@ html[lang=ru] .ph-head h1{font-size:clamp(2.1rem,4.2vw,3.5rem)!important;overflo
 }
 @media (max-width:640px){.popup .pp-perks li{hyphens:none!important;-webkit-hyphens:none!important;overflow-wrap:normal!important;word-break:normal!important}}
 @media (max-width:380px){.popup .pp-perks li{font-size:.68rem!important;padding:0 4px}}
+/* ===== Phone popup: centred card in the middle of the screen ===== */
+@keyframes ppPop{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+@media (max-width:640px){
+ .popup{display:grid!important;place-items:center!important;align-items:center!important;padding:20px!important}
+ .popup[hidden]{display:none!important}
+ .popup .pp{width:100%!important;max-width:360px!important;margin:auto!important;border-radius:16px!important;box-shadow:0 30px 70px rgba(0,0,0,.4)!important;padding-bottom:0!important;animation:ppPop .35s cubic-bezier(.2,.8,.2,1) both!important;max-height:calc(100vh - 40px)!important;overflow-y:auto!important}
+ .popup .pp::before{display:none!important}
+ .popup .pp-img{border-radius:16px 16px 0 0!important;height:clamp(110px,17vh,150px)!important}
+ .popup .pp-body{padding:18px 18px 14px!important}
+ .popup .pp h3{font-size:1.6rem!important}
+ .popup .pp-lead{font-size:.84rem!important}
+ .popup .pp-cta{padding:14px 16px!important}
+}
