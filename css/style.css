@@ -2367,3 +2367,15 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .tx-card.tx-plain .tx-facts li{border-color:rgba(241,231,212,.45);color:#f1e7d4}
 .tx-card.tx-plain .tx-link{border-color:#c6a774!important;color:#f1e7d4!important}
 .tx-card.tx-plain .tx-link:hover{background:#c6a774!important;color:#123c33!important}
+/* photo banners: keep text crisp on bright photos */
+.banner::before,.cta::before{background:radial-gradient(ellipse 80% 62% at 50% 50%,rgba(6,28,24,.66),rgba(6,28,24,.36) 75%),linear-gradient(180deg,rgba(6,28,24,.28),rgba(6,28,24,.5))!important}
+.banner h2,.cta h2{text-shadow:0 2px 6px rgba(0,0,0,.45),0 6px 28px rgba(0,0,0,.45)!important;font-weight:500!important}
+.banner h2 em,.cta h2 em{color:#f6e2b4!important}
+.banner .eyebrow,.cta .eyebrow{color:#fff!important;font-weight:500!important;font-size:.8rem!important;text-shadow:0 1px 4px rgba(0,0,0,.6)}
+.banner .eyebrow::before,.cta .eyebrow::before{background:#f6e2b4!important}
+.banner p,.cta p{color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.banner .btn-ghost,.cta .btn-ghost{background:rgba(6,28,24,.5)!important;border-color:rgba(255,255,255,.9)!important;color:#fff!important;backdrop-filter:blur(3px)}
+.banner::before{background:radial-gradient(ellipse 70% 55% at 50% 50%,rgba(6,28,24,.55),rgba(6,28,24,.12) 80%),linear-gradient(180deg,rgba(6,28,24,.05),rgba(6,28,24,.22))!important}
+.banner .banner-inner{background:rgba(6,28,24,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:38px 34px!important;max-width:min(620px,88vw)}
+.banner h2 em{color:#ffe9bd!important}
+@media (max-width:640px){.banner .eyebrow{letter-spacing:.18em!important;font-size:.72rem!important}.banner .eyebrow::before{display:none!important}.banner .banner-inner{padding:32px 22px!important}}
