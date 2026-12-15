@@ -65,7 +65,7 @@ No website can be guaranteed the number one spot. What decides "guesthouse in Th
 1. **Google Search Console**: verify, submit `sitemap.xml`, then "URL inspection" → "Request indexing" for the home, rooms and beach dinner pages (and their `/ru/` versions).
 2. **Bing Webmaster Tools**: import from Google Search Console. Bing also feeds Yahoo, DuckDuckGo, ChatGPT search and Microsoft Copilot.
 3. **Yandex Webmaster**: verify and submit `sitemap.xml`. Most Russian-speaking travellers search on Yandex.
-4. **IndexNow**: after each update goes live, run `python3 src/indexnow.py` to tell Bing, Yandex and others straight away.
+4. **IndexNow**: runs by itself after each update (GitHub Actions, "Notify search engines"). To send it by hand: `python3 src/indexnow.py`.
 
 ### Outside the website (the biggest wins)
 

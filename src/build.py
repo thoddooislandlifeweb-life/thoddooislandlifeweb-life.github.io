@@ -60,7 +60,7 @@ PAGES = [
     {
         "file": "index.html",
         "title": "Thoddoo Island Life | Boutique Guesthouse on Thoddoo, Maldives",
-        "description": "Boutique garden guesthouse on Thoddoo, Maldives. Rated 9.0 on Booking.com and 4.9 on Google: garden and balcony rooms, island breakfasts, harbour pick-up, near the bikini beach.",
+        "description": "Boutique garden guesthouse on Thoddoo, Maldives, rated 9.0 on Booking.com and 4.9 on Google. Garden and balcony rooms, island breakfast, near the bikini beach.",
         "keywords": "Thoddoo Island Life, Thoddoo guesthouse, guesthouse Thoddoo Maldives, where to stay in Thoddoo, Thoddoo hotel, boutique guesthouse Maldives, local island Maldives, Maldives on a budget, affordable Maldives holiday 2027, Maldives guesthouse near bikini beach, Thoddoo bikini beach, Alif Alif Atoll guesthouse, North Ari Atoll, Maldives honeymoon budget, Maldives family holiday, book direct Maldives",
         "image": "assets/new/frontage.jpg",
         "parts": ["hero", "welcome", "hosts", "three-reasons", "rooms-teaser", "island-banner", "exp-teaser", "reviews"],
@@ -105,11 +105,11 @@ PAGES = [
     {
         "file": "plan.html",
         "title": "Plan Your Trip: How to Get to Thoddoo | Thoddoo Island Life",
-        "description": "How to get from Malé airport to Thoddoo: 20-minute seaplane, daily shared speedboats or the public ferry, plus check-in times and answers to common questions.",
-        "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Velana airport to Thoddoo, Thoddoo FAQ, Maldives local island rules, Maldives travel tips 2027",
+        "description": "How to get from Malé airport to Thoddoo by seaplane, speedboat or ferry, plus private speed launches, private boat trips, local island rules and travel tips.",
+        "keywords": "how to get to Thoddoo, Male to Thoddoo speedboat, private speedboat transfer Thoddoo, speed launch Maldives, private boat trip Thoddoo, Thoddoo seaplane, Thoddoo ferry, Thoddoo transfer, Velana airport to Thoddoo, Thoddoo FAQ, Maldives local island rules, Maldives travel tips 2027",
         "image": "assets/il27.jpg",
         "hero": {"slides": [('assets/il27.jpg', 'center 50%', 'Speedboat transfer to Thoddoo'), ('assets/il43.jpg', 'center 55%', 'Thoddoo beach')], "h1": "Your way <em>to Thoddoo</em>", "lead": "20 minutes by seaplane or about an hour by speedboat from Malé airport. Send us your flight time and we'll arrange it."},
-        "parts": ["travel", "faq"],
+        "parts": ["travel", "trip-extras", "faq"],
         "faq_schema": True,
     },
     {
@@ -137,7 +137,7 @@ EXTRA_PAGES = [
     {
         "file": "privacy.html",
         "title": "Privacy & Cookie Policy | Thoddoo Island Life",
-        "description": "How Thoddoo Island Life's website uses cookies, local storage and external content such as Google Maps.",
+        "description": "How Thoddoo Island Life uses cookies and the details you send us: what we store, why, and how to change your choice at any time.",
         "keywords": "Thoddoo Island Life privacy policy",
         "image": "assets/new/entrance.jpg",
         "label": "Privacy",

@@ -2317,3 +2317,41 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
   .hero2-cta .btn{white-space:normal!important;min-width:0!important;padding:10px 10px!important;text-align:center;justify-content:center;line-height:1.25!important;letter-spacing:.1em!important}
 }
 @media (max-width:340px){.hero2-cta{grid-template-columns:1fr}}
+
+/* Transfers & adventures (Plan your trip) */
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.tx-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--lx-line);border-radius:var(--lx-r);overflow:hidden;transition:transform .35s,box-shadow .35s}
+.tx-card:hover{transform:translateY(-4px);box-shadow:0 24px 40px -28px rgba(18,60,51,.35)}
+.tx-card figure{margin:0;aspect-ratio:16/10;overflow:hidden}
+.tx-card figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.tx-card:hover figure img{transform:scale(1.04)}
+.tx-body{display:flex;flex-direction:column;flex:1;padding:26px 26px 28px}
+.tx-tag{margin:0 0 8px!important;font:500 .64rem/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--lx-brass)}
+.tx-body h3{margin:0 0 10px;font:400 1.6rem/1.15 var(--serif);color:var(--lx-ink)}
+.tx-body>p:not(.tx-tag){margin:0 0 16px;font-size:.95rem;line-height:1.65;color:var(--lx-body)}
+.tx-facts{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tx-facts li{font:500 .74rem/1 var(--sans);padding:8px 12px;border:1px solid var(--lx-line);border-radius:999px;color:var(--lx-ink)}
+.tx-link{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;font:500 .72rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--lx-green,#123c33)!important;padding-bottom:6px;border-bottom:1px solid currentColor;background:none!important}
+.tx-link::after{content:"→";letter-spacing:0}
+@media (max-width:980px){.tx-grid{grid-template-columns:1fr 1fr}.tx-grid .tx-card:last-child{grid-column:1/-1}.tx-grid .tx-card:last-child figure{aspect-ratio:21/9}}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr;gap:18px;margin-top:32px}.tx-grid .tx-card:last-child figure{aspect-ratio:16/10}.tx-body{padding:22px 20px 24px;text-align:center;align-items:center}.tx-facts{justify-content:center}.tx-link{align-self:center}}
+.tx-grid{grid-template-columns:repeat(2,1fr)!important;max-width:980px;margin-left:auto!important;margin-right:auto!important}
+.tx-grid .tx-card:last-child{grid-column:auto!important}.tx-grid .tx-card:last-child figure{aspect-ratio:16/10!important}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr!important}}
+/* Phones: Getting here panel centred like the sections around it */
+@media (max-width:640px){
+  .travel-head,.travel-item{text-align:center!important}
+  .travel-head .eyebrow{justify-content:center!important;display:flex}
+  .travel-head .link-light{margin-left:auto;margin-right:auto;justify-content:center}
+  .travel-item strong{justify-content:center}
+}
+
+/* Bottom bar on phones: light, elegant "Book direct" next to the green WhatsApp */
+.mobile-bar .mb-book{background:#f1e7d4!important;color:#123c33!important;border:1px solid #c6a774!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.6)!important;font-weight:600!important}
+.mobile-bar .mb-book .ic{color:#123c33!important}
+.mobile-bar .mb-book:active{background:#eadcc2!important}
+
+/* Brand name: richer, more elegant wordmark */
+.site-header .brand-text b{font-weight:600!important;letter-spacing:.012em!important;color:#123c33!important}
+.site-header .brand-text b i{font-style:italic;font-weight:500!important;color:#a4834f!important;letter-spacing:.01em}
+.site-header .brand-text small{color:#7d6a4c!important;font-weight:500!important}

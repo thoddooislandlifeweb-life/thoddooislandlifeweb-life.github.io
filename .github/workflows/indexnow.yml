@@ -1,0 +1,18 @@
+# After every update, tell Bing, Yandex and other IndexNow search engines to re-read the site.
+name: Notify search engines
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['.github/**', 'README.md']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 150
+      - name: Send IndexNow ping
+        run: python3 src/indexnow.py
