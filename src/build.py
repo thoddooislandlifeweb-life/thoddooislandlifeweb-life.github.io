@@ -593,7 +593,7 @@ FOOTER = f"""<footer class="footer">
 <div class="popup" id="popup" hidden role="dialog" aria-modal="true" aria-labelledby="popupTitle">
   <div class="popup-card pp">
     <button class="lb-close dark pp-x" aria-label="Close">×</button>
-    <figure class="pp-img"><img src="assets/new/frontage-sm.jpg" alt="The red wooden gate and flower pots at the entrance of Thoddoo Island Life" loading="lazy" width="900" height="1200"><figcaption>Thoddoo Island Life</figcaption></figure>
+    <figure class="pp-img"><img src="assets/il96.jpg" alt="Two-storey guesthouse building with balconies among frangipani trees" loading="lazy" width="1600" height="900" style="object-position:68% 45%"><figcaption>Thoddoo Island Life</figcaption></figure>
     <div class="pp-body">
       <p class="pp-eyebrow">Exclusive direct rate</p>
       <h3 id="popupTitle">Book direct, <em>pay less</em></h3>
