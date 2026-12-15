@@ -411,7 +411,8 @@ def head(page, lang="en"):
     isize = image_size(ROOT / page["image"])
     img_dims = f'\n<meta property="og:image:width" content="{isize[0]}">\n<meta property="og:image:height" content="{isize[1]}">' if isize else ""
     pre = page["hero"]["slides"][0][0] if "hero" in page else ""
-    preload = f'\n<link rel="preload" as="image" href="{pre}" fetchpriority="high">' if pre else ""
+    preload = (f'\n<link rel="preload" as="image" href="{pre[:-4]}-sm.jpg" media="(max-width:700px)" fetchpriority="high">'
+               f'\n<link rel="preload" as="image" href="{pre}" media="(min-width:701px)" fetchpriority="high">') if pre else ""
     if page["file"] == "index.html":
         preload = ('\n<link rel="preload" as="image" href="assets/new/frontage.jpg" '
                    'imagesrcset="assets/new/frontage-sm.jpg 900w, assets/new/frontage.jpg 1680w" '
@@ -506,7 +507,7 @@ def page_hero(page, label):
     """Split page header: title, breadcrumb and proof on one side, a sharp framed slideshow on the other."""
     h = page["hero"]
     slides = "".join(
-        f'<div class="ph-slide{" on" if i == 0 else ""}" style="background-image:url(\'{img}\');background-position:{pos}" data-cap="{cap}"></div>'
+        f'<div class="ph-slide{" on" if i == 0 else ""}" style="background-image:url(\'{img}\');--sm:url(\'/{img[:-4].lstrip("./")}-sm.jpg\');background-position:{pos}" data-cap="{cap}"></div>'
         for i, (img, pos, cap) in enumerate(h["slides"]))
     n = len(h["slides"])
     on = ' class="on"'
