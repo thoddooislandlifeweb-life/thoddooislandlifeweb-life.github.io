@@ -2484,3 +2484,8 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
   .lx-hero .quickbook .stepper{gap:12px!important}
 }
 @media (min-width:641px) and (max-width:1100px){.teaser{text-align:center}.teaser .eyebrow{justify-content:center}}
+/* Russian: long words never spill out */
+@media (max-width:400px){html[lang=ru] .perks li span{white-space:normal!important}}
+html[lang=ru] .ph-head h1{font-size:clamp(2.1rem,4.2vw,3.5rem)!important;overflow-wrap:anywhere}
+/* laptop widths: hero eyebrow stays on one line */
+@media (min-width:981px) and (max-width:1440px){.lx-hero .hero-head .eyebrow,.lx-hero .eyebrow{white-space:nowrap;letter-spacing:.2em!important;font-size:.64rem!important}}
