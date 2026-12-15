@@ -299,7 +299,7 @@ def hotel_schema():
         "paymentAccepted": "Cash",
         "availableLanguage": "English",
         "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": a, "value": True} for a in amen],
-        "sameAs": [BOOKING_URL, TRIPADVISOR_URL, INSTAGRAM_URL, FACEBOOK_URL],
+        "sameAs": [BOOKING_URL, TRIPADVISOR_URL, INSTAGRAM_URL, FACEBOOK_URL, "https://www.agoda.com/thoddoo-island-life/hotel/male-city-and-airport-mv.html", "https://www.trip.com/hotels/thoddoo-hotel-detail-105446381/thoddoo-island-life/"],
     }
 
 
