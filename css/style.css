@@ -2403,3 +2403,5 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 #reviews .rv-nav button:hover{background:#123c33!important;color:#fff!important;border-color:#123c33!important}
 #reviews .rv-big,#reviews .rv-big *,#reviews .rv-summary .rv-big b,#reviews .rv-summary .rv-big strong,#reviews .rv-summary .rv-big span{color:#fff!important}
 #reviews .rv-summary span.rv-big{color:#fff!important}
+/* phone bar: champagne-gold Book direct */
+.mobile-bar .mb-book{background:linear-gradient(135deg,#e2c58f 0%,#c9a464 55%,#b48d4e 100%)!important;color:#14302a!important;border:1px solid #a8844a!important;font-weight:600!important;box-shadow:0 6px 18px -8px rgba(120,85,30,.55),inset 0 1px 0 rgba(255,255,255,.45)!important}
