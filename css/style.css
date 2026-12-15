@@ -2461,3 +2461,12 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .lx-hero .quickbook .qb-date:hover .ic{background-color:#123c33!important}
 @media (max-width:640px){.tx-card .tx-link{letter-spacing:.12em!important;font-size:.68rem!important;padding:15px 14px!important;text-align:center}
  html[lang=ru] .eyebrow{letter-spacing:.18em!important}}
+/* Russian desktop header: tighter menu so the brand name fits */
+@media (min-width:1281px){html[lang=ru] .nav .brand-text{display:flex!important}
+ html[lang=ru] .site-header .nav-links{gap:clamp(12px,1.3vw,22px)!important}
+ html[lang=ru] .site-header .nav-links a{letter-spacing:.1em!important}}
+/* footer banner: keep text readable on the bright beach */
+.foot-cta::before{background:linear-gradient(90deg,rgba(6,30,24,.72) 0%,rgba(6,30,24,.45) 55%,rgba(6,30,24,.35) 100%)!important}
+.foot-cta h2{text-shadow:0 2px 6px rgba(0,0,0,.4),0 6px 24px rgba(0,0,0,.35)}
+.foot-cta h2 em{color:#f3dfb2!important}
+.footer .foot-cta h2 em,.site-footer .foot-cta h2 em,footer .foot-cta h2 em,.foot-cta h2 em{color:#ffe7b8!important}

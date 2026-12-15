@@ -353,30 +353,36 @@ const popup = $('#popup');
 function applyConsent(choice) {
   if (choice === 'all') { loadMap(); loadAnalytics(); }
 }
+const session = {
+  get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } },
+  set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} },
+};
+let popupTimer = 0;
 function schedulePopup() {
-  if (store.get('til-popup')) return;
-  setTimeout(() => {
-    if (lb.hidden && !document.body.classList.contains('menu-open') && cookies.hidden) {
-      popup.hidden = false;
-      track('view_promotion', { promotion_name: 'book_direct_popup' });
-    }
+  if (session.get('til-popup-seen') || popupTimer) return;
+  popupTimer = setTimeout(function tryShow() {
+    if (!lb.hidden || document.body.classList.contains('menu-open')) { popupTimer = setTimeout(tryShow, 3000); return; }
+    popup.hidden = false;
+    session.set('til-popup-seen', '1');
+    track('view_promotion', { promotion_name: 'book_direct_popup' });
   }, POPUP_DELAY_MS);
 }
-const consent = store.get('til-consent');
-if (consent) { applyConsent(consent); schedulePopup(); }
+const consent = store.get('til-consent-v2');
+if (consent) applyConsent(consent);
 else cookies.hidden = false;
+schedulePopup();
 $$('[data-consent]', cookies).forEach(b => b.addEventListener('click', () => {
   const choice = b.dataset.consent;
-  store.set('til-consent', choice);
+  store.set('til-consent-v2', choice);
   cookies.hidden = true;
   applyConsent(choice);
   schedulePopup();
 }));
 $$('[data-reset-consent]').forEach(b => b.addEventListener('click', () => {
-  store.del('til-consent'); cookies.hidden = false;
+  store.del('til-consent-v2'); cookies.hidden = false;
 }));
 
-const closePopup = () => { popup.hidden = true; store.set('til-popup', '1'); };
+const closePopup = () => { popup.hidden = true; session.set('til-popup-seen', '1'); };
 $('.lb-close', popup).onclick = closePopup;
 $('.later', popup).onclick = closePopup;
 $('[data-wa]', popup).addEventListener('click', closePopup);
