@@ -2379,3 +2379,27 @@ main .soc .ic{width:21px;height:21px;color:#fff!important}
 .banner .banner-inner{background:rgba(6,28,24,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);padding:38px 34px!important;max-width:min(620px,88vw)}
 .banner h2 em{color:#ffe9bd!important}
 @media (max-width:640px){.banner .eyebrow{letter-spacing:.18em!important;font-size:.72rem!important}.banner .eyebrow::before{display:none!important}.banner .banner-inner{padding:32px 22px!important}}
+/* reviews: light warm sand salon (replaces the deep green) */
+#reviews{background:linear-gradient(180deg,#f3ebdd 0%,#efe4d1 100%)!important;color:#2b2a26!important}
+#reviews h2,#reviews .rv-summary h2{color:#1d2a26!important}
+#reviews h2 em{color:#a4834f!important}
+#reviews .eyebrow{color:#a4834f!important}
+#reviews .rv-summary p,#reviews .rv-summary span,#reviews .rv-summary small,#reviews .rv-summary li,#reviews .rv-summary strong,#reviews .rv-summary b{color:#3b3a35!important}
+#reviews .rv-score,#reviews .rv-google{background:#fffdf8!important;border:1px solid #e2d6c0!important}
+#reviews .rv-big{background:#123c33!important;border-color:#123c33!important;color:#fff!important}
+#reviews .rv-g-logo{border-color:#d9ccb3!important;color:#3b3a35!important}
+#reviews .rv-bars i{background:#e6dbc7!important}
+#reviews .rv-bars i::after{background:linear-gradient(90deg,#b8955c,#a4834f)!important}
+#reviews .rv{background:#fffdf8!important;border:1px solid #e6dac4!important;box-shadow:0 24px 50px -34px rgba(70,50,20,.35)!important;color:#2b2a26!important;backdrop-filter:none!important}
+#reviews .rv blockquote{color:#2b2a26!important}
+#reviews .rv figcaption{border-color:#ece2d1!important}
+#reviews .rv figcaption b{border-color:#a4834f!important;color:#a4834f!important}
+#reviews .rv figcaption span{color:#1d2a26!important}
+#reviews .rv figcaption small{color:#7d7464!important}
+#reviews .rv-src{border-color:#d9ccb3!important;color:#6b604f!important}
+#reviews .rv-stars{color:#c39a4f!important}
+#reviews .rv-nav{color:#6b604f!important}
+#reviews .rv-nav button{border-color:#cdbfa6!important;color:#123c33!important;background:#fffdf8!important}
+#reviews .rv-nav button:hover{background:#123c33!important;color:#fff!important;border-color:#123c33!important}
+#reviews .rv-big,#reviews .rv-big *,#reviews .rv-summary .rv-big b,#reviews .rv-summary .rv-big strong,#reviews .rv-summary .rv-big span{color:#fff!important}
+#reviews .rv-summary span.rv-big{color:#fff!important}
