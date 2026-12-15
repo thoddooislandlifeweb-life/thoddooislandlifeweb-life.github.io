@@ -10,7 +10,7 @@ const INSTAGRAM_URL = 'https://www.instagram.com/thoddooislandlife/';
 const FACEBOOK_URL = 'https://www.facebook.com/Experience.the.local.life/';
 const EMAIL = '';             // e.g. 'hello@thoddooislandlife.com'
 const BOOKING_URL = 'https://www.booking.com/hotel/mv/thoddoo-island-life.html';
-const POPUP_DELAY_MS = 6000; // book-direct popup appears this long after the page opens
+const POPUP_DELAY_MS = 10000; // book-direct popup appears this long after the page opens
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];

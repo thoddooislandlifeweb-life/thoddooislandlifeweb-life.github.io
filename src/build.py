@@ -591,27 +591,28 @@ FOOTER = f"""<footer class="footer">
 </div>
 
 <div class="popup" id="popup" hidden role="dialog" aria-modal="true" aria-labelledby="popupTitle">
-  <div class="popup-card">
-    <button class="lb-close dark" aria-label="Close">×</button>
-    <img src="assets/il04.jpg" alt="Bright deluxe room with a king bed and garden window" loading="lazy">
-    <div>
-      <p class="eyebrow">Best rate guaranteed</p>
-      <h3 id="popupTitle">Book direct <em>&amp; save</em></h3>
-      <p>Book with us directly on WhatsApp and get a better price than on booking websites. Same room, better rate.</p>
-      <a class="btn btn-dark" href="#" data-wa data-wa-text="Hello Thoddoo Island Life! I would like to book direct and get your best rate.">Book on WhatsApp</a>
-      <button class="btn-link later">Maybe later</button>
+  <div class="popup-card pp">
+    <button class="lb-close dark pp-x" aria-label="Close">×</button>
+    <figure class="pp-img"><img src="assets/new/frontage-sm.jpg" alt="The red wooden gate and flower pots at the entrance of Thoddoo Island Life" loading="lazy" width="900" height="1200"><figcaption>Thoddoo Island Life</figcaption></figure>
+    <div class="pp-body">
+      <p class="pp-eyebrow">Exclusive direct rate</p>
+      <h3 id="popupTitle">Book direct, <em>pay less</em></h3>
+      <p class="pp-lead">Message us before you book. You always get our best price, lower than on booking websites.</p>
+      <ul class="pp-perks"><li>Best rate, guaranteed</li><li>No booking fees</li><li>Talk straight to your hosts</li></ul>
+      <a class="btn pp-cta" href="#" data-wa data-wa-text="Hello Thoddoo Island Life! I would like to book direct and get your best rate."><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg>Get my direct rate</a>
+      <button class="btn-link later pp-later">Maybe later</button>
     </div>
   </div>
 </div>
 
-<div class="cookies" id="cookies" hidden role="dialog" aria-labelledby="cookieTitle">
-  <h4 id="cookieTitle">Cookies &amp; privacy</h4>
-  <p>We use your browser's storage to remember your choices, and load Google Maps and Google Fonts. Accepting lets us show the island map. Declining keeps external content off.</p>
+<div class="cookies ck" id="cookies" hidden role="dialog" aria-labelledby="cookieTitle">
+  <div class="ck-head"><span class="ck-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><path fill="none" stroke="currentColor" stroke-width="1.4" d="M12 3a9 9 0 1 0 9 9 3 3 0 0 1-3.6-3.4A3 3 0 0 1 12 3z"/><circle cx="8.5" cy="11" r="1" fill="currentColor"/><circle cx="12" cy="15.5" r="1" fill="currentColor"/><circle cx="15.5" cy="12.5" r=".9" fill="currentColor"/></svg></span><h4 id="cookieTitle">Your privacy</h4></div>
+  <p>We use a few cookies to remember your choices and to show the island map and fonts from Google. You decide.</p>
   <div class="cookie-actions">
-    <button class="btn btn-dark" data-consent="all">Accept</button>
-    <button class="btn btn-outline" data-consent="essential">Decline</button>
+    <button class="btn ck-yes" data-consent="all">Accept all</button>
+    <button class="btn ck-no" data-consent="essential">Essential only</button>
   </div>
-  <a href="privacy.html">Privacy &amp; cookie policy</a>
+  <a class="ck-link" href="privacy.html">Read our privacy &amp; cookie policy</a>
 </div>
 
 <script src="js/main.js?v={ASSET_V}"></script>
