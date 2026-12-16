@@ -296,7 +296,7 @@ def hotel_schema():
         "checkinTime": "12:00",
         "checkoutTime": "10:30",
         "petsAllowed": False,
-        "paymentAccepted": "Cash",
+        "paymentAccepted": "Cash, Credit Card", "currenciesAccepted": "USD",
         "availableLanguage": "English",
         "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": a, "value": True} for a in amen],
         "sameAs": [BOOKING_URL, TRIPADVISOR_URL, INSTAGRAM_URL, FACEBOOK_URL, "https://www.agoda.com/thoddoo-island-life/hotel/male-city-and-airport-mv.html", "https://www.trip.com/hotels/thoddoo-hotel-detail-105446381/thoddoo-island-life/"],
@@ -718,7 +718,7 @@ def llms_txt():
 - Food: continental breakfast with fresh island fruit, Maldivian lunches and dinners, seafood barbecues, private beach dinners.
 - Activities: snorkelling with turtles, sandbank picnics, manta and dolphin trips, fishing, bike rides along Vaau Magu (the Wow Road), fruit-farm visits.
 - Guest rating: 9.0 "Wonderful" on Booking.com; staff rated 9.5.
-- House rules: no pets, non-smoking rooms, payment in cash at the guesthouse. Thoddoo is a local island, so no alcohol is served.
+- House rules: no pets, non-smoking rooms, payment in cash or by card in USD (4% commission on card payments). Thoddoo is a local island, so no alcohol is served.
 - Languages: English website with a full Russian version.
 
 ## Pages

@@ -244,7 +244,6 @@
  "Message": "Сообщение",
  "(optional)": "(необязательно)",
  "Send on WhatsApp": "Отправить в WhatsApp",
- "Extra beds: $15 per child (0–12), $25 from 13 years · Cribs $10 per night · Payment in cash · No pets.": "Доп. кровать: $15 за ребёнка (0–12 лет), $25 с 13 лет · Детская кроватка $10 за ночь · Оплата наличными · Без животных.",
  "Map of Thoddoo Island Life": "Карта Thoddoo Island Life",
  "Arrival time, transfers, trips you'd like…": "Время прибытия, трансфер, желаемые экскурсии…",
  "Photo credits": "Авторы фото",
@@ -312,7 +311,6 @@
  "Are children welcome?": "Можно ли с детьми?",
  "Children of all ages are welcome. Extra beds cost $15 per child per night (up to 12 years) or $25 from 13 years, and cribs are $10 per night, subject to availability.": "Дети любого возраста приветствуются. Доп. кровать стоит $15 за ребёнка за ночь (до 12 лет) или $25 с 13 лет, детская кроватка — $10 за ночь, при наличии.",
  "Is there Wi-Fi? How do I pay?": "Есть ли Wi-Fi? Как оплатить?",
- "Free Wi-Fi covers the whole property (guests rate it 9.4). Payment at the guesthouse is in cash.": "Бесплатный Wi-Fi работает на всей территории (гости оценивают его на 9,4). Оплата в гостевом доме наличными.",
  "Are pets allowed?": "Можно ли с животными?",
  "Sorry, pets are not allowed.": "К сожалению, размещение с животными не допускается.",
  "Privacy &amp;": "Конфиденциальность и",
@@ -384,7 +382,6 @@
  "Extra beds &amp; cribs": "Доп. кровати и кроватки",
  "Extra bed $15 per child per night (0–12 years), $25 from 13 years. Crib $10 per night. On request, subject to availability.": "Доп. кровать $15 за ребёнка за ночь (0–12 лет), $25 с 13 лет. Детская кроватка $10 за ночь. По запросу, при наличии.",
  "Payment": "Оплата",
- "Cash at the guesthouse.": "Наличными в гостевом доме.",
  "Pets": "Животные",
  "Pets are not allowed.": "Размещение с животными не допускается.",
  "Smoking": "Курение",
@@ -527,7 +524,6 @@
  "Taste the farms": "Вкус фермерских фруктов",
  "The Wow Road of palms, fruit farms, two bikini beaches and turtles on the reef.": "Пальмовая «Дорога Вау», фруктовые фермы, два бикини-пляжа и черепахи на рифе.",
  "The green side": "Зелёные",
- "The local currency is the Maldivian Rufiyaa (MVR). Many places accept clean US$20 and US$50 notes, but change may come in Rufiyaa. Payment at the guesthouse is in cash.": "Местная валюта — мальдивская руфия (MVR). Во многих местах принимают чистые купюры по 20 и 50 $, но сдачу могут дать в руфиях. В гестхаусе оплата наличными.",
  "The places that": "Места, которые",
  "The reef starts a few metres from the beach. Turtles often feed here in the mornings; ask us for the best entry point.": "Риф начинается в нескольких метрах от пляжа. По утрам здесь часто кормятся черепахи; спросите нас, где лучше заходить в воду.",
  "Thoddoo Island Life · Thoddoo, Alif Alif Atoll, Maldives · Island photos: Velaa Getaways and Wikimedia Commons contributors,": "Thoddoo Island Life · Тодду, атолл Алиф Алиф, Мальдивы · Фото острова: Velaa Getaways и авторы Wikimedia Commons,",
@@ -808,5 +804,9 @@
  "A manta ray gliding through clear blue Maldivian water": "Скат манта скользит в прозрачной голубой воде Мальдив",
  "A family cycling down a sandy palm-shaded road on Thoddoo": "Семья катается на велосипедах по песчаной пальмовой дороге Тодду",
  "A cyclist crossing the green farm fields of Thoddoo, lined with palms": "Велосипедист среди зелёных полей Тодду в окружении пальм",
- "A small boat on the horizon under a glowing orange Maldivian sunset": "Лодка на горизонте под оранжевым мальдивским закатом"
+ "A small boat on the horizon under a glowing orange Maldivian sunset": "Лодка на горизонте под оранжевым мальдивским закатом",
+ "Cash and card payments in USD. A 4% commission is charged on card payments.": "Оплата наличными или картой в долларах США. При оплате картой взимается комиссия 4%.",
+ "Extra beds: $15 per child (0–12), $25 from 13 years · Cribs $10 per night · Cash or card in USD (4% card fee) · No pets.": "Доп. кровать: $15 за ребёнка (0–12 лет), $25 с 13 лет · Детская кроватка $10 за ночь · Оплата наличными или картой в USD (комиссия 4% за карту) · Без животных.",
+ "Free Wi-Fi covers the whole property (guests rate it 9.4). We accept cash and card payments in USD; a 4% commission is charged on card payments.": "Бесплатный Wi-Fi работает на всей территории (гости оценивают его на 9,4). Мы принимаем оплату наличными и картой в долларах США; при оплате картой взимается комиссия 4%.",
+ "The local currency is the Maldivian Rufiyaa (MVR). Many places accept clean US$20 and US$50 notes, but change may come in Rufiyaa. At the guesthouse we accept cash and card payments in USD; a 4% commission is charged on card payments.": "Местная валюта — мальдивская руфия (MVR). Во многих местах принимают чистые купюры по 20 и 50 $, но сдачу могут дать в руфиях. В гостевом доме мы принимаем оплату наличными и картой в долларах США; при оплате картой взимается комиссия 4%."
 }
