@@ -2547,3 +2547,7 @@ html[lang=ru] .ph-head h1{font-size:clamp(2.1rem,4.2vw,3.5rem)!important;overflo
  .romance .btn{letter-spacing:.1em!important;padding-left:18px!important;padding-right:18px!important}
 }
 @media (max-width:640px){.hero2-grid>.hero-head{width:auto!important;max-width:100%!important;box-sizing:border-box}.wa-text{display:inline-block;padding:7px 0}}
+
+/* dining photos: even 2x2 grid, same size, level rows */
+.dine-grid{align-items:start}
+.dine-grid img,.dine-grid img.tall{aspect-ratio:4/3!important;height:auto!important;transform:none!important;grid-row:auto!important}
